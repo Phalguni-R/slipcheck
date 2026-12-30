@@ -2,7 +2,7 @@
 name = "slipcheck"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["pydantic>=2.6"]
+dependencies = ["pydantic>=2.6", "pillow>=10.1", "numpy>=1.26"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
