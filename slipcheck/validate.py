@@ -9,7 +9,7 @@ from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
-from slipcheck.catalog import CATALOG
+from slipcheck.catalog import CATALOG, RECEIVERS, SUPPLIERS
 from slipcheck.evaluate import compare_slip
 from slipcheck.extract import parse_date, parse_money
 
@@ -68,6 +68,17 @@ def validate(raw: dict | None) -> list[Flag]:
 
     if not (raw.get("received_by") or "").strip():
         flags.append(Flag("missing_signature", [("received_by", None)], "no one signed for this delivery"))
+    
+    def key(text):  # compare names ignoring case, spaces and punctuation
+        return re.sub(r"[^a-z0-9]", "", (text or "").lower())
+
+    supplier = raw.get("supplier")
+    if key(supplier) not in {key(s) for s in SUPPLIERS}:
+        flags.append(Flag("unknown_supplier", [("supplier", None)], f"{supplier!r} is not a known supplier"))
+
+    receiver = raw.get("received_by")
+    if key(receiver) and key(receiver) not in {key(r) for r in RECEIVERS}:
+        flags.append(Flag("unknown_receiver", [("received_by", None)], f"{receiver!r} is not on the staff list"))   
 
     # Row checks
     line_totals = []

@@ -59,3 +59,12 @@ def test_missing_signature():
 
 def test_no_output():
     assert rules(None) == {"no_output"}
+
+
+def test_unknown_supplier():
+    assert "unknown_supplier" in rules(changed(supplier="Green Vally Produce"))
+
+
+def test_receiver_punctuation_is_not_a_false_alarm():
+    assert "unknown_receiver" not in rules(changed(received_by="J Patel"))
+    assert "unknown_receiver" in rules(changed(received_by="J. Pate1"))
