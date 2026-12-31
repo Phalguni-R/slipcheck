@@ -1,5 +1,6 @@
 """Extract structured data from slip images with a vision-language model."""
 import argparse
+import io
 import json
 import time
 from datetime import date, datetime
@@ -7,9 +8,12 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 from dotenv import load_dotenv
+from PIL import Image
 from pydantic import BaseModel
 
 from slipcheck.schema import DeliverySlip
+
+DEFAULT_MODELS = {"gemini": "gemini-3.5-flash-lite", "ollama": "qwen2.5vl:7b"}
 
 PROMPT = """You are transcribing a photo of a handwritten delivery slip.
 Copy every value exactly as it is written, character for character.
@@ -83,7 +87,7 @@ def to_delivery_slip(raw: dict) -> DeliverySlip:
     })
 
 
-# Calling Gemini
+# Backend 1: Gemini (cloud API)
 def extract_gemini(client, image_path: str, model: str) -> dict:
     from google.genai import types
 
@@ -96,12 +100,11 @@ def extract_gemini(client, image_path: str, model: str) -> dict:
         ],
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
-            response_schema=ExtractedSlip,   # forces JSON in exactly this shape
+            response_schema=ExtractedSlip,
             temperature=0,
         ),
     )
     latency = time.perf_counter() - start
-
     raw = resp.parsed.model_dump() if resp.parsed else json.loads(resp.text)
     usage = resp.usage_metadata
     return {
@@ -113,33 +116,70 @@ def extract_gemini(client, image_path: str, model: str) -> dict:
     }
 
 
+# Backend 2: Qwen-VL via Ollama (runs locally on your Mac)
+def extract_ollama(image_path: str, model: str, max_side: int = 1280) -> dict:
+    import ollama
+
+    img = Image.open(image_path)
+    img.thumbnail((max_side, max_side))          # fewer pixels -> fewer tokens -> faster
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG", quality=90)
+
+    start = time.perf_counter()
+    resp = ollama.chat(
+        model=model,
+        messages=[{"role": "user", "content": PROMPT, "images": [buf.getvalue()]}],
+        format=ExtractedSlip.model_json_schema(),  # same schema as Gemini
+        options={"temperature": 0},
+    )
+    latency = time.perf_counter() - start
+    raw = ExtractedSlip.model_validate_json(resp.message.content).model_dump()
+    return {
+        "raw": raw,
+        "latency_s": round(latency, 2),
+        "input_tokens": resp.prompt_eval_count,
+        "output_tokens": resp.eval_count,
+        "thinking_tokens": None,
+    }
+
+
 def with_retries(fn, attempts: int = 5):
-    """Retry on errors (e.g. rate limits), waiting longer each time: 5s, 10s, 20s, 40s."""
+    """Retry temporary errors (rate limits, server errors). Fail fast on permanent ones."""
     for i in range(attempts):
         try:
             return fn()
         except Exception as e:
-            if i == attempts - 1:
+            code = getattr(e, "code", None)
+            temporary = code == 429 or (isinstance(code, int) and code >= 500)
+            if not temporary or i == attempts - 1:
                 raise
             wait = 5 * 2 ** i
-            print(f"  {e.__class__.__name__}: {str(e)[:100]} -> retrying in {wait}s")
+            print(f"  {e.__class__.__name__} {code}: retrying in {wait}s")
             time.sleep(wait)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", default="gemini-3.5-flash-lite")
+    parser.add_argument("--backend", choices=["gemini", "ollama"], default="gemini")
+    parser.add_argument("--model", default=None, help="defaults depend on backend")
     parser.add_argument("--manifest", default="data/generated/manifest.jsonl")
     parser.add_argument("--out", default="data/results")
     parser.add_argument("--limit", type=int, default=None, help="only process the first N slips")
-    parser.add_argument("--delay", type=float, default=6.0, help="seconds between calls")
+    parser.add_argument("--delay", type=float, default=None, help="seconds between calls")
     args = parser.parse_args()
 
-    load_dotenv()
-    from google import genai
-    client = genai.Client()  # reads GEMINI_API_KEY from the environment
+    model = args.model or DEFAULT_MODELS[args.backend]
+    delay = args.delay if args.delay is not None else (6.0 if args.backend == "gemini" else 0.0)
 
-    out_dir = Path(args.out) / args.model
+    if args.backend == "gemini":
+        load_dotenv()
+        from google import genai
+        client = genai.Client()  # reads GEMINI_API_KEY from .env
+        call = lambda path: extract_gemini(client, path, model)
+    else:
+        call = lambda path: extract_ollama(path, model)
+
+    out_dir = Path(args.out) / model.replace(":", "-")   # "qwen2.5vl:7b" -> "qwen2.5vl-7b"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     with open(args.manifest) as f:
@@ -148,24 +188,34 @@ def main() -> None:
     done = skipped = 0
     for entry in entries:
         out_path = out_dir / f"{entry['slip_id']}.json"
-        if out_path.exists():          # cached: don't spend quota twice
+        if out_path.exists():          # cached: don't redo work
             skipped += 1
             continue
 
-        result = with_retries(lambda: extract_gemini(client, entry["image"], args.model))
         try:
-            to_delivery_slip(result["raw"])
-            result["parsed_ok"], result["parse_error"] = True, None
-        except ValueError as e:
-            result["parsed_ok"], result["parse_error"] = False, str(e)
+            result = with_retries(lambda: call(entry["image"]))
+            result["extraction_error"] = None
+        except ValueError as e:        # model returned broken/invalid JSON: record it, keep going
+            result = {"raw": None, "latency_s": None, "input_tokens": None,
+                      "output_tokens": None, "thinking_tokens": None,
+                      "extraction_error": str(e)[:300]}
 
-        result.update({"slip_id": entry["slip_id"], "model": args.model,
+        if result["raw"] is None:
+            result["parsed_ok"], result["parse_error"] = False, "no output"
+        else:
+            try:
+                to_delivery_slip(result["raw"])
+                result["parsed_ok"], result["parse_error"] = True, None
+            except ValueError as e:
+                result["parsed_ok"], result["parse_error"] = False, str(e)
+
+        result.update({"slip_id": entry["slip_id"], "model": model,
                        "difficulty": entry["difficulty"]})
         out_path.write_text(json.dumps(result, indent=2))
         done += 1
         print(f"{entry['slip_id']} ({entry['difficulty']}): "
               f"{result['latency_s']}s, parsed_ok={result['parsed_ok']}")
-        time.sleep(args.delay)
+        time.sleep(delay)
 
     print(f"Done: {done} new, {skipped} cached, results in {out_dir}")
 
