@@ -8,14 +8,15 @@ SURFACE = (70, 62, 55)  # desk colour visible around the paper
 PAD = 0.10              # desk border on each side, as a fraction of page width
 
 LEVELS = {
-    "clean":  {"rotate": 0.5, "warp": 0.00, "blur": (0.0, 0.3), "scale": 1.00, "contrast": 1.00,
-               "shadow": 0.05, "glare": 0.00, "noise": 2,  "jpeg_quality": 92},
-    "medium": {"rotate": 3.0, "warp": 0.03, "blur": (0.5, 1.0), "scale": 0.75, "contrast": 0.85,
-               "shadow": 0.30, "glare": 0.15, "noise": 6,  "jpeg_quality": 70},
-    "hard":   {"rotate": 7.0, "warp": 0.06, "blur": (1.0, 1.8), "scale": 0.50, "contrast": 0.65,
-               "shadow": 0.55, "glare": 0.35, "noise": 12, "jpeg_quality": 40},
+    "clean":   {"rotate": 0.5,  "warp": 0.00, "blur": (0.0, 0.3), "scale": 1.00, "contrast": 1.00,
+                "shadow": 0.05, "glare": 0.00, "noise": 2,  "jpeg_quality": 92},
+    "medium":  {"rotate": 3.0,  "warp": 0.03, "blur": (0.5, 1.0), "scale": 0.75, "contrast": 0.85,
+                "shadow": 0.30, "glare": 0.15, "noise": 6,  "jpeg_quality": 70},
+    "hard":    {"rotate": 7.0,  "warp": 0.06, "blur": (1.0, 1.8), "scale": 0.50, "contrast": 0.65,
+                "shadow": 0.55, "glare": 0.35, "noise": 12, "jpeg_quality": 40},
+    "extreme": {"rotate": 10.0, "warp": 0.08, "blur": (1.2, 1.9), "scale": 0.45, "contrast": 0.60,
+                "shadow": 0.60, "glare": 0.25, "noise": 14, "jpeg_quality": 35},
 }
-
 
 def perspective_coeffs(src, dst):
     """Coefficients for PIL's PERSPECTIVE transform that move the src corners to dst.

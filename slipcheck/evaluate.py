@@ -214,7 +214,7 @@ def main() -> None:
     structured = [s for s in summaries if "field_accuracy" in s]
     if structured:
         print(f"\nField accuracy by difficulty\n{'':<14}" + "".join(f"{s['model']:>24}" for s in structured))
-        for d in ["clean", "medium", "hard"]:
+        for d in ["clean", "medium", "hard", "extreme"]:
             print(f"{d:<14}" + "".join(f"{pct(s['by_difficulty'].get(d)):>24}" for s in structured))
         print(f"\nField accuracy by field\n{'':<14}" + "".join(f"{s['model']:>24}" for s in structured))
         for f in HEADER_FIELDS + ITEM_FIELDS:
