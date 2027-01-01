@@ -87,21 +87,29 @@ def to_delivery_slip(raw: dict) -> DeliverySlip:
     })
 
 
+def perturbed_bytes(image_path: str, scale: float = 0.85) -> bytes:
+    """Slightly different copy of the photo (smaller, re-compressed) for a second opinion."""
+    img = Image.open(image_path)
+    img = img.resize((int(img.width * scale), int(img.height * scale)), Image.Resampling.LANCZOS)
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG", quality=85)
+    return buf.getvalue()
+
+
 # Backend 1: Gemini (cloud API)
-def extract_gemini(client, image_path: str, model: str) -> dict:
+def extract_gemini(client, image_path: str, model: str,
+                   temperature: float = 0.0, perturb: bool = False) -> dict:
     from google.genai import types
 
+    image = perturbed_bytes(image_path) if perturb else Path(image_path).read_bytes()
     start = time.perf_counter()
     resp = client.models.generate_content(
         model=model,
-        contents=[
-            types.Part.from_bytes(data=Path(image_path).read_bytes(), mime_type="image/jpeg"),
-            PROMPT,
-        ],
+        contents=[types.Part.from_bytes(data=image, mime_type="image/jpeg"), PROMPT],
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=ExtractedSlip,
-            temperature=0,
+            temperature=temperature,
         ),
     )
     latency = time.perf_counter() - start
@@ -121,7 +129,7 @@ def extract_ollama(image_path: str, model: str, max_side: int = 1280) -> dict:
     import ollama
 
     img = Image.open(image_path)
-    img.thumbnail((max_side, max_side))          # fewer pixels -> fewer tokens -> faster
+    img.thumbnail((max_side, max_side))
     buf = io.BytesIO()
     img.save(buf, format="JPEG", quality=90)
 
@@ -129,7 +137,7 @@ def extract_ollama(image_path: str, model: str, max_side: int = 1280) -> dict:
     resp = ollama.chat(
         model=model,
         messages=[{"role": "user", "content": PROMPT, "images": [buf.getvalue()]}],
-        format=ExtractedSlip.model_json_schema(),  # same schema as Gemini
+        format=ExtractedSlip.model_json_schema(),
         options={"temperature": 0},
     )
     latency = time.perf_counter() - start
@@ -166,6 +174,8 @@ def main() -> None:
     parser.add_argument("--out", default="data/results")
     parser.add_argument("--limit", type=int, default=None, help="only process the first N slips")
     parser.add_argument("--delay", type=float, default=None, help="seconds between calls")
+    parser.add_argument("--temperature", type=float, default=0.0, help="Gemini only")
+    parser.add_argument("--perturb", action="store_true", help="Gemini only: send a slightly altered image")
     args = parser.parse_args()
 
     model = args.model or DEFAULT_MODELS[args.backend]
@@ -174,12 +184,12 @@ def main() -> None:
     if args.backend == "gemini":
         load_dotenv()
         from google import genai
-        client = genai.Client()  # reads GEMINI_API_KEY from .env
-        call = lambda path: extract_gemini(client, path, model)
+        client = genai.Client()
+        call = lambda path: extract_gemini(client, path, model, args.temperature, args.perturb)
     else:
         call = lambda path: extract_ollama(path, model)
 
-    out_dir = Path(args.out) / model.replace(":", "-")   # "qwen2.5vl:7b" -> "qwen2.5vl-7b"
+    out_dir = Path(args.out) / model.replace(":", "-")
     out_dir.mkdir(parents=True, exist_ok=True)
 
     with open(args.manifest) as f:
@@ -188,14 +198,14 @@ def main() -> None:
     done = skipped = 0
     for entry in entries:
         out_path = out_dir / f"{entry['slip_id']}.json"
-        if out_path.exists():          # cached: don't redo work
+        if out_path.exists():
             skipped += 1
             continue
 
         try:
             result = with_retries(lambda: call(entry["image"]))
             result["extraction_error"] = None
-        except ValueError as e:        # model returned broken/invalid JSON: record it, keep going
+        except ValueError as e:
             result = {"raw": None, "latency_s": None, "input_tokens": None,
                       "output_tokens": None, "thinking_tokens": None,
                       "extraction_error": str(e)[:300]}
@@ -210,7 +220,8 @@ def main() -> None:
                 result["parsed_ok"], result["parse_error"] = False, str(e)
 
         result.update({"slip_id": entry["slip_id"], "model": model,
-                       "difficulty": entry["difficulty"]})
+                       "difficulty": entry["difficulty"],
+                       "temperature": args.temperature, "perturbed": args.perturb})
         out_path.write_text(json.dumps(result, indent=2))
         done += 1
         print(f"{entry['slip_id']} ({entry['difficulty']}): "
