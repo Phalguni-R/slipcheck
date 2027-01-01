@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "features": [
+    "flagged",
+    "disagree",
+    "slip_flags",
+    "slip_disagree_rate",
+    "is_slip_number",
+    "is_supplier",
+    "is_delivery_date",
+    "is_grand_total",
+    "is_received_by",
+    "is_description",
+    "is_quantity",
+    "is_unit",
+    "is_unit_price",
+    "is_line_total"
+  ],
+  "weights": [
+    -3.7688363888293996,
+    -3.6107132689540196,
+    -2.058087542636558,
+    -0.7434763807584618,
+    -1.3700503174543122,
+    -0.7793171685532605,
+    -1.847679445160561,
+    1.2274294369869587,
+    0.2764802485194124,
+    0.8121412772186292,
+    0.41972656578962786,
+    0.721626630943528,
+    0.7105412482494343,
+    1.183573743619765
+  ],
+  "intercept": 5.797490638313476,
+  "threshold": 0.5147311184250941,
+  "target_accuracy": 0.99,
+  "trained_on_slips": 150
+}
