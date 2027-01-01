@@ -10,6 +10,8 @@ dependencies = [
     "python-dotenv>=1.0",
     "pytesseract>=0.3.10",
     "ollama>=0.4",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
 ]
 
 [project.optional-dependencies]
