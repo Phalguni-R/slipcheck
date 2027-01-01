@@ -33,7 +33,7 @@
     1.183573743619765
   ],
   "intercept": 5.797490638313476,
-  "threshold": 0.5147311184250941,
-  "target_accuracy": 0.99,
+  "threshold": 0.9107564351950298,
+  "target_accuracy": 0.995,
   "trained_on_slips": 150
 }
