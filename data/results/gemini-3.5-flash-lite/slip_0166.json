@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "G-2938",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "01/04/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "12",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "203.50"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "100.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      }
+    ],
+    "grand_total": "652.50",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 3.19,
+  "input_tokens": 1155,
+  "output_tokens": 566,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0166",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

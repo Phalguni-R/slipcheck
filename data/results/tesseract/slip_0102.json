@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0102",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # D477\n\nsupplier Empire Dairy CO\nDate 05/24/2026\n\nitem aty\nMl Purpose Flour\n\nLemons\n\nHeavy Cream\n\nWhole Milk\n\nunsalted Butter\n\nReceived by L. Garlla\n\nUnit\n\nbag\n\nCast\not\n\nPrice\n\nGrand Total bo {9\n\n",
+  "latency_s": 0.15
+}

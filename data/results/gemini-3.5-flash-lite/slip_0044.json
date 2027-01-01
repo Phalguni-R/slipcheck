@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "A-1828",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "05/05/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "64.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "136.80"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      }
+    ],
+    "grand_total": "750.80",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 3.63,
+  "input_tokens": 1155,
+  "output_tokens": 327,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0044",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

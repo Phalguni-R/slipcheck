@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "H-4981",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/28/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "264.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "3200.00",
+        "line_total": "3200.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "9",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "36.90"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "4",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "126.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "19.80"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      }
+    ],
+    "grand_total": "4057.20",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 1.64,
+  "input_tokens": 1155,
+  "output_tokens": 573,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0007",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

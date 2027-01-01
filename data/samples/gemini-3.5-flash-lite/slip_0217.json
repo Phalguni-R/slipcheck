@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "H-4897",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "10/29/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "12",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "3.85"
+      },
+      {
+        "description": "Cilantero",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "Yellow onions",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "15.40",
+        "line_total": "77.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "29.75"
+      }
+    ],
+    "grand_total": "168.20",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.23,
+  "input_tokens": 1155,
+  "output_tokens": 377,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0217",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

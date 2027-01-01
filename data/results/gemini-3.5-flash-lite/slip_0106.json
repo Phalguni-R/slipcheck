@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "C-6993",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "04/11/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "91.20"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "149.80"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "302.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "11",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "101.75"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "98.00"
+      }
+    ],
+    "grand_total": "788.10",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.44,
+  "input_tokens": 1155,
+  "output_tokens": 570,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0106",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

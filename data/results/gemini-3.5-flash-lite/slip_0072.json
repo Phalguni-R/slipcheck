@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "E-3050",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "06/05/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      }
+    ],
+    "grand_total": "233.25",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.7,
+  "input_tokens": 1155,
+  "output_tokens": 267,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0072",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

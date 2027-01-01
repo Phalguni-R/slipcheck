@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "F-3079",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "05/18/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "4",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "16.40"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      },
+      {
+        "description": "Roma Tomatos",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "28.50",
+        "line_total": "228.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "182.50"
+      }
+    ],
+    "grand_total": "549.50",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.29,
+  "input_tokens": 1155,
+  "output_tokens": 445,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0119",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

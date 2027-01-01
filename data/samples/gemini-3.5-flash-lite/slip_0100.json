@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "F-7311",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "05/30/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "64.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "132.00"
+      }
+    ],
+    "grand_total": "222.00",
+    "received_by": null
+  },
+  "latency_s": 4.17,
+  "input_tokens": 1155,
+  "output_tokens": 257,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0100",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

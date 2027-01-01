@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0252",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # A-9433\n\nsupplier _Eri\u00e9 Meat & Poultry\nDate 07/06/2026\n\nItem Qty Unit Price Total\nCanned Chickpeas cose 24.60 227.40\nLemons case 38.00 38.00\n\nHeavy Cream at 560 28.00\n\nGrand Total 287.40\n\nReceived by\n\n",
+  "latency_s": 0.17
+}

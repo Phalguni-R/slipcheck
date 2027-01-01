@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0097",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # A-39338\n\nsupplier Niagara Fresh Distributors\nDate 01/09/2026\n\nItem Qty Unit Price Total\nBasmati Rice bag 29.00 319.00\nCanned Chickpeas case 24.60 24.60\n\nLemons case 38.00 456.00\nUnsalted Butter lb 4.95 19.85\n\nShredded Mozzarella bag 21.90 42.80\nGreen Bell Peppers case 27.50 220.00\n\nGranulated Sugar bag 22.30 159.60\n\nAll Purpose Flour I bag (18.25 200.75\n\nGrand Total ] G3 7.6 0\n\nReceived by L. Gar Cla\n\n",
+  "latency_s": 0.21
+}

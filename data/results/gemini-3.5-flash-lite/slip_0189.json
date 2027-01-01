@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "F-9535",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/31/2026",
+    "items": [
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "235.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "96.00"
+      },
+      {
+        "description": "Canned ChickPeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "42.35"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      }
+    ],
+    "grand_total": "1187.00",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 3.72,
+  "input_tokens": 1155,
+  "output_tokens": 573,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0189",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

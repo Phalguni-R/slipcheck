@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "D-1944",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "01/17/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "110.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "129.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "30.75",
+        "line_total": "369.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      }
+    ],
+    "grand_total": "970.50",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.78,
+  "input_tokens": 1155,
+  "output_tokens": 389,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0141",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "model": "gemini-3.5-flash-lite",
+    "n_slips": 300,
+    "read_rate": 0.9957805907172996,
+    "read_rate_ci": [
+      0.9941054643938187,
+      0.997203666304179
+    ],
+    "latency_median_s": 3.41,
+    "latency_p95_s": 10.63,
+    "field_accuracy": 0.9976349614395887,
+    "field_accuracy_ci": [
+      0.996622691292876,
+      0.9985446985446985
+    ],
+    "slip_exact_match": 0.9266666666666666,
+    "parse_ok_rate": 1.0,
+    "extra_rows": 0,
+    "by_field": {
+      "slip_number": 0.94,
+      "supplier": 1.0,
+      "delivery_date": 0.9966666666666667,
+      "grand_total": 1.0,
+      "received_by": 1.0,
+      "description": 0.9993920972644377,
+      "quantity": 1.0,
+      "unit": 1.0,
+      "unit_price": 0.9993920972644377,
+      "line_total": 0.9987841945288753
+    },
+    "by_difficulty": {
+      "clean": 0.997583081570997,
+      "hard": 0.9965714285714286,
+      "medium": 0.9989708404802744
+    }
+  },
+  {
+    "model": "qwen2.5vl-7b",
+    "n_slips": 60,
+    "read_rate": 0.989430894308943,
+    "read_rate_ci": [
+      0.982101167315175,
+      0.9959316517493898
+    ],
+    "latency_median_s": 39.8,
+    "latency_p95_s": 53.16,
+    "field_accuracy": 0.9940700808625337,
+    "field_accuracy_ci": [
+      0.9895561357702349,
+      0.9978609625668449
+    ],
+    "slip_exact_match": 0.8666666666666667,
+    "parse_ok_rate": 0.9833333333333333,
+    "extra_rows": 0,
+    "by_field": {
+      "slip_number": 0.9333333333333333,
+      "supplier": 1.0,
+      "delivery_date": 0.9833333333333333,
+      "grand_total": 0.9833333333333333,
+      "received_by": 1.0,
+      "description": 0.9967845659163987,
+      "quantity": 0.9967845659163987,
+      "unit": 1.0,
+      "unit_price": 0.9903536977491961,
+      "line_total": 1.0
+    },
+    "by_difficulty": {
+      "clean": 0.996039603960396,
+      "hard": 0.9893333333333333,
+      "medium": 0.9983333333333333
+    }
+  },
+  {
+    "model": "tesseract",
+    "n_slips": 300,
+    "read_rate": 0.35411783091107985,
+    "read_rate_ci": [
+      0.3210980876002468,
+      0.3864935867717509
+    ],
+    "latency_median_s": 0.16,
+    "latency_p95_s": 0.2
+  }
+]

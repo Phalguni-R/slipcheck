@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "C-6456",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "09/23/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "418.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "64.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      }
+    ],
+    "grand_total": "1024.50",
+    "received_by": null
+  },
+  "latency_s": 1.9,
+  "input_tokens": 1155,
+  "output_tokens": 389,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0077",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

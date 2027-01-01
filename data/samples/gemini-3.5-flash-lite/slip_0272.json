@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "G-8986",
+    "supplier": "Green valley Produce",
+    "delivery_date": "10/19/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "9.90"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "98.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "146.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "174.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "129.50"
+      }
+    ],
+    "grand_total": "557.40",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.35,
+  "input_tokens": 1155,
+  "output_tokens": 384,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0272",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0254",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # C-5#24\n\nsupplier Green Valley Produce\nDate 02/25/2026\n\nItem Qty Unit Price Total\n\nGarlic Peeled jor 225 46.25\n\nGranulated Sugar bag 22.80 22.80\n\nHeavy Cream gt : 41.20\n\nlarge Egg cace 44.00 264.00\n\nGreen Bell Peppers case = 27.50 165.00\n\nRusset Potatoes bog 16.25: 134.00\n\nUnsated Butter lb 4.95 397.60\n\nYellow Onions bag 14.00 126.00\n\nGrandTotal 878.85\n\nReceived by\n\n",
+  "latency_s": 0.22
+}

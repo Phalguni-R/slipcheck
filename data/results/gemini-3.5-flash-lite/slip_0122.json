@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "D-3466",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "07/29/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "29.70"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      }
+    ],
+    "grand_total": "248.95",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 1.71,
+  "input_tokens": 1155,
+  "output_tokens": 263,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0122",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

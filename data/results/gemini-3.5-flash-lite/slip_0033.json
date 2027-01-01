@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "H-2989",
+    "supplier": "Green valley Produce",
+    "delivery_date": "1/19/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "32.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "9",
+        "unit": "ct",
+        "unit_price": "5.60",
+        "line_total": "50.40"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.0"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "8.25",
+        "line_total": "8.25"
+      }
+    ],
+    "grand_total": "889.15",
+    "received_by": "D okafor"
+  },
+  "latency_s": 4.46,
+  "input_tokens": 1155,
+  "output_tokens": 378,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0033",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

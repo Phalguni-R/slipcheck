@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0109",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nslip # A-8231_\n\nsupplier _Buf falo Wholesale Grocers\nDate 04/22/2026\n\nItem aty Unit Price Total\n\nRomaine Lettuce : case 32.00 128.00\n\nRusset Potatoes bag 1675 83 6\nCilantro _ bunch 4.20 1.20\nCanned Chickpeas case 24.60\nAUL Purpose Flour us bag,\u2014\u2014 18.25\n\nLemons _ case 38.00\n\nGrand Total\n\nReceived by A. Chen\n\n",
+  "latency_s": 0.17
+}

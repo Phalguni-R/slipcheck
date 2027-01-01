@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "H-7703",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "09/09/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "12",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "418.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "9",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "10.80"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "68.40"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      }
+    ],
+    "grand_total": "681.35",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.96,
+  "input_tokens": 1155,
+  "output_tokens": 500,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0108",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

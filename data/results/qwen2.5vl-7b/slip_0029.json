@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "6-8381",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "06/07/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "2",
+        "unit": "qt",
+        "unit_price": "4.60",
+        "line_total": "9.20"
+      },
+      {
+        "description": "Lilamtre",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "27.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "55.00"
+      },
+      {
+        "description": "Casset Potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "5.44",
+        "line_total": "59.84"
+      }
+    ],
+    "grand_total": "535.94",
+    "received_by": "M. Rosa"
+  },
+  "latency_s": 45.25,
+  "input_tokens": 1670,
+  "output_tokens": 385,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0029",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "E-3736",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "01/24/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.42",
+        "line_total": "128.94"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "26.95"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "9",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "83.25"
+      }
+    ],
+    "grand_total": "468.44",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 1.49,
+  "input_tokens": 1155,
+  "output_tokens": 500,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0148",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

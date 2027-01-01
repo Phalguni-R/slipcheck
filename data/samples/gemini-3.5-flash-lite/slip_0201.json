@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "G-4104",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "09/27/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "18.25"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "6",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "150.75"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "Granulated Suger",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "159.60"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      }
+    ],
+    "grand_total": "1050.70",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.1,
+  "input_tokens": 1155,
+  "output_tokens": 513,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0201",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

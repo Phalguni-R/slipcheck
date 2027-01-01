@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "A-4189",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "10/11/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "290.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "54.45"
+      }
+    ],
+    "grand_total": "716.95",
+    "received_by": null
+  },
+  "latency_s": 1.93,
+  "input_tokens": 1155,
+  "output_tokens": 321,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0076",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

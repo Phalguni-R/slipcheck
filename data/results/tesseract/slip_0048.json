@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0048",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # B-7730\n\nSupplier Niagara Fresh Distributors\n\nDate 12/02/2026\n\nItem Qty Unit\n\nPrice\n\nTotal\n\nHeavy Cream\n\n5.60\n\n37.20\n\nRomaine Lettuce cace\n\n32.00\n\n172.00\n\n: Lemons case\n\n38.00\n\n418.00\n\nRoma Ti omatoes Case\n\n18.50\n\n72.50\n\nCanola Oil J49\n\n34-09\n\n187.00\n\nCilantro bunch Lee,\n\n3.96\n\nGrandTotal 7037.66\n\nReceived by g Kim\n\n",
+  "latency_s": 0.17
+}

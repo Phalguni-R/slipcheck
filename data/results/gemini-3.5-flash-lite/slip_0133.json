@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "G-6754",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "07/12/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "4",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "22.40"
+      },
+      {
+        "description": "Romain Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      }
+    ],
+    "grand_total": "492.40",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.98,
+  "input_tokens": 1155,
+  "output_tokens": 328,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0133",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

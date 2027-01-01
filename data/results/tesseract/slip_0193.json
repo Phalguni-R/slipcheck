@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0193",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # E-S669\n\nsupplier Erle Meat & Poultry\nDate 09/30/2026\n\nItem Qty Unit Price Total\n\nAll Purpose Flour bag 18.25 2S\nRusset Potatoes 10 bag 1675 167.50\nWhole Mik gal 4.10 16.90\nGround Beef Ib $20 $20\n\nYellow Onions bag '4.00 126,00\n\nLemons case 38.00 223.00\n\nGarlic Peeled jor 9.25 37.00\n\nGrand Total TABS\n\nReceived by M. Rossi\n\n",
+  "latency_s": 0.2
+}

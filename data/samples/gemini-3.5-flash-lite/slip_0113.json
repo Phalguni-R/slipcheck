@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "E-3604",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "02/17/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "9",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "83.25"
+      },
+      {
+        "description": "Russet potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Green Bell Pepers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "10",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "56.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "41.60"
+      },
+      {
+        "description": "cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.32",
+        "line_total": "7.92"
+      }
+    ],
+    "grand_total": "438.77",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.25,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0113",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0095",
+  "model": "tesseract",
+  "difficulty": "extreme",
+  "text": "bing 1,20\nIb 4.31\n\nbag 16.78\n\ngal 4.10\ncase 32,00\n\n27.50\n\n",
+  "latency_s": 0.17
+}

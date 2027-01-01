@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "A-9433",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "07/06/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "221.40"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "38.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      }
+    ],
+    "grand_total": "287.40",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 3.86,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0252",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

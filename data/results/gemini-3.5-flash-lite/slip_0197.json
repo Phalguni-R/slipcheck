@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "F-3521",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "10/02/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "1",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "4.10"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "10",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "315.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "182.40"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      }
+    ],
+    "grand_total": "1176.50",
+    "received_by": null
+  },
+  "latency_s": 2.6,
+  "input_tokens": 1155,
+  "output_tokens": 385,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0197",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

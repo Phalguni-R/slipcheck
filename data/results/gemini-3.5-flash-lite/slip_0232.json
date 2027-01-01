@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "F-2854",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "09/04/2026",
+    "items": [
+      {
+        "description": "Yellow Onions",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "112.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "192.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "85.60"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      }
+    ],
+    "grand_total": "647.00",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 3.06,
+  "input_tokens": 1155,
+  "output_tokens": 448,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0232",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

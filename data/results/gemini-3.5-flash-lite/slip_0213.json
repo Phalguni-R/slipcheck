@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "A-5421",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "04/24/2026",
+    "items": [
+      {
+        "description": "Large eggs",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "132.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "221.40"
+      },
+      {
+        "description": "Russet potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      }
+    ],
+    "grand_total": "520.90",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.77,
+  "input_tokens": 1155,
+  "output_tokens": 268,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0213",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

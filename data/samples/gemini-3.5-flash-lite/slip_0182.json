@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "A-8896",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "05/13/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "342.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "164.25"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "55.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "9",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "10.80"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "5",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "46.25"
+      }
+    ],
+    "grand_total": "626.50",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 4.08,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0182",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

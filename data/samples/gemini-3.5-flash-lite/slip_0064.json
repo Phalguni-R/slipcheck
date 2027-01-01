@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "B-6447",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "01/23/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "9",
+        "unit": "gal",
+        "unit_price": "4.72",
+        "line_total": "42.48"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "2",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "2.40"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "221.40"
+      }
+    ],
+    "grand_total": "378.28",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 3.85,
+  "input_tokens": 1155,
+  "output_tokens": 323,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0064",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "G-8054",
+    "supplier": "Erie Meat + Poultry",
+    "delivery_date": "06/15/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "16",
+        "unit": "bag",
+        "unit_price": "2.30",
+        "line_total": "36.80"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "222.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "2",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "11.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      }
+    ],
+    "grand_total": "952.80",
+    "received_by": "A Chen"
+  },
+  "latency_s": 4.92,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0202",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

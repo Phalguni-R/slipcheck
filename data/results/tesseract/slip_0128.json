@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0128",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # H-6636\n\nSupplier Buffalo Wholesale Grocers\n\nDate 04/\\5/2026\n\nQty\n\nUnit\n\nPrice Total\n\nchicken Breast\n\n\\b\n\n3,85 34.65\n\nBasmati Rice\n\nbag\n\n24,00 232,00\n\nGvanulated Suga\n\nbag\n\n22.30 22,80\n\nGround Beef\n\n\\b\n\n5.20 10.40\n\nRusset Potatoes\n\nbag\n\n(6. 75 83.15\n\nGarlic Peeled\n\nJar\n\n4.25 64.75\n\nReceived by A. chew\n\nGrandTotal 443.35\n\n",
+  "latency_s": 0.18
+}

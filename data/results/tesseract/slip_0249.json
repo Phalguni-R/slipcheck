@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0249",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # D-2416\n\nSupplier Ewpire Dairy Co.\n\nDate 04/25/2026\n\nItem Qty Price Total\n\nGveev Bell Peppers 27.50 220.00\n\nChicken Bveast 3.35 30,30\n\ncanola oil 5 31.50 220,50\n\nGrandTotal 471,30\n\nReceived by M,. Rossi\n\n",
+  "latency_s": 0.2
+}

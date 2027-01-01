@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "G-7277",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "12/05/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "275.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "200.75"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "31.20"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "73.80"
+      }
+    ],
+    "grand_total": "1013.05",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.99,
+  "input_tokens": 1155,
+  "output_tokens": 510,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0235",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

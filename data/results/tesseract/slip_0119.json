@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0119",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # F-30719\n\nsupplier Erie Meat & Poultry\nDate 05/18/2026\n\nItem Qty Unit Price Total\n\nWhole Milk got 4.10 16.40\ncase 2460 49.20\n\n5.20 36.40\nRoma Tomatos case 8.50 3t.00\n\nCanned Chickpeas\n\n= a)\n\nGround Beef\n\nGranulated Sugar bag 28.50 228.00\n\nAll Purpose Flour 40 bag 8.25 182.50\n\nGrand Total 549.50 fan\n\nReceived by (Le Garcia\n\n",
+  "latency_s": 0.18
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0206",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # D-4920\n\nSupplier Green Valley Produce\n\nDate 05/1 #/2026\n\nItem Qty Unit Price Total\n\nCanned Chickpeas cace 24.60 147.60\n\nGranulated Sugar bag \u00ab22.80 = 45.60\n\nKoma Tomatoec cace \u2014- 18.50 148.00\n\nGround Beef 10 lb 5.20 52.00\n\nCemone 12 cace 38.00 456.00\n\nYellow Onione bog 14.00 14.00\n\nRomaine Lettuce cace 32.00 288.00\n\nGrand Total afte 4.20\n\nReceived by L. Garcia\n\n",
+  "latency_s": 0.19
+}

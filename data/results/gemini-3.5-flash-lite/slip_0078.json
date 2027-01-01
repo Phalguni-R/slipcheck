@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "A-8775",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/02/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "26.95"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Yellow onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "410.00",
+        "line_total": "4100.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      }
+    ],
+    "grand_total": "4684.55",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.29,
+  "input_tokens": 1155,
+  "output_tokens": 452,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0078",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

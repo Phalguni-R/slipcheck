@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "B-4675",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "11/28/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "7",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "220.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "150.75"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Green Bell Pepers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      }
+    ],
+    "grand_total": "611.40",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 4.74,
+  "input_tokens": 1155,
+  "output_tokens": 563,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0161",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

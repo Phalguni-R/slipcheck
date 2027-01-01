@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "C-7440",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "06/15/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "256.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "98.00"
+      }
+    ],
+    "grand_total": "494.00",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.76,
+  "input_tokens": 1155,
+  "output_tokens": 322,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0215",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0214",
+  "model": "tesseract",
+  "difficulty": "extreme",
+  "text": "DELIVERY SLIP\n\nSip # $5\nSuppier\nDate\n\nHam\n\n",
+  "latency_s": 0.16
+}

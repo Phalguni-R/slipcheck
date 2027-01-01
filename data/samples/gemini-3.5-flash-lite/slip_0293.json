@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "H-4673",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "12/18/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "176.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "112.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "24.61",
+        "line_total": "172.27"
+      }
+    ],
+    "grand_total": "712.27",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.37,
+  "input_tokens": 1155,
+  "output_tokens": 331,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0293",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

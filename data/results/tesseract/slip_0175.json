@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0175",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # tt-34-94\n\nSupplier Lakeshore Foods\n\nDate O+/30/2026\n\nItem Qty Unit Price\n\nTotal\n\nChicken Breast 3.85\n\n3.85\n\n64.20\n\nShvedded mozzarella kag 21.40\n\nBasmati Rice i bag 29.00\n\n148.00\n\nYellow onions bag 14.00\n\n42.00\n\nGrandTotal 255.05\n\nReceived by S. Kim\n\n",
+  "latency_s": 0.19
+}

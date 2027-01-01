@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "F-2443",
+    "supplier": "Empire Dary Co.",
+    "delivery_date": "02/24/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "76.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "174.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "185.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      }
+    ],
+    "grand_total": "759.55",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.86,
+  "input_tokens": 1155,
+  "output_tokens": 389,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0053",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

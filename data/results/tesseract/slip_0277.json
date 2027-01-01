@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0277",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nSlip # E-3604\n\nSupplier Empire Dairy Co.\nDate 10/19/2026\n\nItem Qty Unit Price Total\n\nRomaine Lettuce case 32.00 256.00\n\nGreen Bell Peppers 3 case 2750 82,50\n\nUnsalted Butter G lb 4.95 19.30\n\nRoma Tomatoes case 18.50 S550\nBasmati Rice bag 29.00 3438.00\nWhole Milk gal \u00ab410 9S.10\nCanola Oil Jug 31.50 187.50\nCilantro bunch 1.20 8.40\nGrandTotal 972.30\n\nReceived by\n\n",
+  "latency_s": 0.22
+}

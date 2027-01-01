@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "B-1273",
+    "supplier": "Buffab Wholesale Grocers",
+    "delivery_date": "02/04/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "205.20"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "6.75",
+        "line_total": "6.75"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      }
+    ],
+    "grand_total": "369.55",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.89,
+  "input_tokens": 1155,
+  "output_tokens": 267,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0117",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

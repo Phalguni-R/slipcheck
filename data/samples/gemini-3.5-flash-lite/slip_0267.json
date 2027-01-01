@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "A-2616",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "09/16/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "12",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "5",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "6.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "440.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "109.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "23.12",
+        "line_total": "208.08"
+      }
+    ],
+    "grand_total": "1072.43",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 4.06,
+  "input_tokens": 1155,
+  "output_tokens": 510,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0267",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

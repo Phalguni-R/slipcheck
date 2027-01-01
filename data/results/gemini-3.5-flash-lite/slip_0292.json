@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "6-6080",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "11/05/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "73.80"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "152.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      }
+    ],
+    "grand_total": "444.65",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.73,
+  "input_tokens": 1155,
+  "output_tokens": 384,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0292",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

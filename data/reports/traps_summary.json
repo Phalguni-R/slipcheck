@@ -1,0 +1,204 @@
+{
+  "gemini-3.5-flash-lite": {
+    "by_type": {
+      "grand_total_wrong": {
+        "faithful": 23,
+        "guessed": 1
+      },
+      "missing_signature": {
+        "faithful": 36
+      },
+      "price_changed": {
+        "faithful": 52,
+        "other": 1
+      },
+      "trap_misspelling": {
+        "faithful": 26,
+        "guessed": 2
+      },
+      "line_total_wrong": {
+        "faithful": 13,
+        "guessed": 5,
+        "other": 2
+      },
+      "trap_implausible_price": {
+        "faithful": 22,
+        "other": 1
+      }
+    },
+    "by_difficulty": {
+      "hard": {
+        "faithful": 38,
+        "guessed": 4
+      },
+      "clean": {
+        "faithful": 55,
+        "guessed": 1
+      },
+      "extreme": {
+        "faithful": 42,
+        "other": 4,
+        "guessed": 3
+      },
+      "medium": {
+        "faithful": 37
+      }
+    },
+    "control_error_rate": {
+      "slip_number": 0.10333333333333333,
+      "supplier": 0.03,
+      "delivery_date": 0.06,
+      "grand_total": 0.03260869565217391,
+      "received_by": 0.007575757575757576,
+      "description": 0.006184291898577613,
+      "quantity": 0.006686930091185411,
+      "unit": 0.0024316109422492403,
+      "unit_price": 0.01338432122370937,
+      "line_total": 0.012307692307692308
+    },
+    "introduced_misspellings": {
+      "supplier": 9,
+      "description": 10
+    },
+    "examples": [
+      {
+        "slip_id": "slip_0011",
+        "difficulty": "hard",
+        "type": "grand_total_wrong",
+        "written": "1090.55",
+        "plausible": "1080.55",
+        "model": "1080.55"
+      },
+      {
+        "slip_id": "slip_0181",
+        "difficulty": "extreme",
+        "type": "trap_misspelling",
+        "written": "Cilantero",
+        "plausible": "Cilantro",
+        "model": "Cilantro"
+      },
+      {
+        "slip_id": "slip_0064",
+        "difficulty": "hard",
+        "type": "line_total_wrong",
+        "written": "112.00",
+        "plausible": "111.00",
+        "model": "111.00"
+      },
+      {
+        "slip_id": "slip_0212",
+        "difficulty": "clean",
+        "type": "line_total_wrong",
+        "written": "60.25",
+        "plausible": "50.25",
+        "model": "50.25"
+      },
+      {
+        "slip_id": "slip_0195",
+        "difficulty": "hard",
+        "type": "line_total_wrong",
+        "written": "38.60",
+        "plausible": "33.60",
+        "model": "33.60"
+      },
+      {
+        "slip_id": "slip_0147",
+        "difficulty": "extreme",
+        "type": "trap_misspelling",
+        "written": "Roma Tomatos",
+        "plausible": "Roma Tomatoes",
+        "model": "Roma Tomatoes"
+      },
+      {
+        "slip_id": "slip_0039",
+        "difficulty": "hard",
+        "type": "line_total_wrong",
+        "written": "67.20",
+        "plausible": "57.20",
+        "model": "57.20"
+      },
+      {
+        "slip_id": "slip_0023",
+        "difficulty": "extreme",
+        "type": "line_total_wrong",
+        "written": "89.00",
+        "plausible": "88.00",
+        "model": "88.00"
+      }
+    ]
+  },
+  "qwen2.5vl-7b": {
+    "by_type": {
+      "grand_total_wrong": {
+        "faithful": 5
+      },
+      "price_changed": {
+        "faithful": 9
+      },
+      "line_total_wrong": {
+        "faithful": 2,
+        "guessed": 1,
+        "other": 1
+      },
+      "trap_misspelling": {
+        "guessed": 1
+      },
+      "missing_signature": {
+        "faithful": 3
+      },
+      "trap_implausible_price": {
+        "faithful": 4
+      }
+    },
+    "by_difficulty": {
+      "extreme": {
+        "faithful": 5,
+        "other": 1
+      },
+      "medium": {
+        "faithful": 7
+      },
+      "hard": {
+        "guessed": 2,
+        "faithful": 7
+      },
+      "clean": {
+        "faithful": 4
+      }
+    },
+    "control_error_rate": {
+      "slip_number": 0.18333333333333332,
+      "supplier": 0.03333333333333333,
+      "delivery_date": 0.13333333333333333,
+      "grand_total": 0.23636363636363636,
+      "received_by": 0.07017543859649122,
+      "description": 0.01935483870967742,
+      "quantity": 0.03858520900321544,
+      "unit": 0.003215434083601286,
+      "unit_price": 0.07718120805369127,
+      "line_total": 0.06188925081433225
+    },
+    "introduced_misspellings": {
+      "supplier": 2,
+      "description": 1
+    },
+    "examples": [
+      {
+        "slip_id": "slip_0047",
+        "difficulty": "hard",
+        "type": "trap_misspelling",
+        "written": "Granulated Suger",
+        "plausible": "Granulated Sugar",
+        "model": "Granulated Sugar"
+      },
+      {
+        "slip_id": "slip_0039",
+        "difficulty": "hard",
+        "type": "line_total_wrong",
+        "written": "67.20",
+        "plausible": "57.20",
+        "model": "57.20"
+      }
+    ]
+  }
+}

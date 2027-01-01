@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "F-9697",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "05/20/2026",
+    "items": [
+      {
+        "description": "yellow onions",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "302.50"
+      },
+      {
+        "description": "chicken Breast",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "3.85"
+      },
+      {
+        "description": "Canda oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      }
+    ],
+    "grand_total": "617.85",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 38.79,
+  "input_tokens": 1670,
+  "output_tokens": 282,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0040",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

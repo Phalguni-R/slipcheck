@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0191",
+  "model": "tesseract",
+  "difficulty": "extreme",
+  "text": "5\n\n",
+  "latency_s": 0.15
+}

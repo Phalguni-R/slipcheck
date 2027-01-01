@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "E-1856",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "01/09/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "17.70",
+        "line_total": "159.60"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "39.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      }
+    ],
+    "grand_total": "222.30",
+    "received_by": "S Kim"
+  },
+  "latency_s": 1.65,
+  "input_tokens": 1155,
+  "output_tokens": 262,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0043",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

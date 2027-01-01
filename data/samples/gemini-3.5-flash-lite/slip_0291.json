@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "C-4463",
+    "supplier": "Green valley Produce",
+    "delivery_date": "11/26/2026",
+    "items": [
+      {
+        "description": "Romaine lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "88.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "83.75"
+      },
+      {
+        "description": "Yelow Onions",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "1400.00",
+        "line_total": "14000.00"
+      }
+    ],
+    "grand_total": "14435.75",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.73,
+  "input_tokens": 1155,
+  "output_tokens": 273,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0291",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

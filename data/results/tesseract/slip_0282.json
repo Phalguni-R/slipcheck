@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0282",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # E-61\n\nsupplier  Buffglo Wholesqle Grocers\n\nDate 02/12/2026\n\nItem Qty Unit Price Total\nRoma Tomatoes 48.50 111.00\nBasmati Rice 12 bag 2200 348.00\nGreen Bell. Peppers cae 2790 192.90\n\nCanned Chickpeas case 24.60 49,20\n\nRusset Potatoes bag 16.45 \u201850.25\nGranwated Sugar bag 22.80 273.60\nLarge Eggs case 4.00 220.00\nGarlic Peeled yr 425 83.25\n\nGrand Total 4327.80\n\nReceived by wh Patel\n\n",
+  "latency_s": 0.22
+}

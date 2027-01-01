@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "H-3340",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "03/13/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "91.20"
+      }
+    ],
+    "grand_total": "698.70",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.38,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0003",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

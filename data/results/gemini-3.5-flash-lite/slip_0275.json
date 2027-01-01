@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "B-2552",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "06/22/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Shredded Mozarella",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "107.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      }
+    ],
+    "grand_total": "475.30",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 5.2,
+  "input_tokens": 1155,
+  "output_tokens": 328,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0275",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

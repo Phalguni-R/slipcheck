@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "A-3938",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "01/09/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "42.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "159.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "200.75"
+      }
+    ],
+    "grand_total": "1437.60",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.03,
+  "input_tokens": 1155,
+  "output_tokens": 575,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0097",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

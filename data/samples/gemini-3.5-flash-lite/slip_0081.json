@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "D-1831",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "09/29/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "1",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "31.50"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "256.80"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "7.20"
+      }
+    ],
+    "grand_total": "631.00",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.94,
+  "input_tokens": 1155,
+  "output_tokens": 506,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0081",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

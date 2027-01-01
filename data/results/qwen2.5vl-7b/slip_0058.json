@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "F-3093",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "12/26/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Canned chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "12",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "275.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      }
+    ],
+    "grand_total": "1088.90",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 168.39,
+  "input_tokens": 1670,
+  "output_tokens": 443,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0058",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

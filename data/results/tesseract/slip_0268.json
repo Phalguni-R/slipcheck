@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0268",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # E8238\n\nsupplier Lakeshore Foods\n\nDate 40/4/2026\n\nItem\n\nQty\n\nUnit Price\n\nTotal\n\nRusset Potdtoes\n\nbag 16, 3S\n\nHFS\n\ncase 44.00\n\n_ 308.00\n\ngees\nCilantro\n\nbunch 4.20\n\n4.80\n\nRomaine lettuce\n\ncase 3.2.00\n\ne 288.00\n\nCanola cil\n\n9 34.50\n\n1.26.00\n\nCanned Chickpeas\n\ncase 24.60\n\n44.2020\n\nRoma Tomstos\n\ncase 1%50\n\n37.00\n\nUnsaited Butter\n\nGAS\n\n2440\n\nReceived by D. Okafor\n\nGrand Total\n\n4082.95\n\n",
+  "latency_s": 0.22
+}

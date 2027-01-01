@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "6-161",
+    "supplier": "Empire Dairy Co",
+    "delivery_date": "01/16/2021",
+    "items": [
+      {
+        "description": "Kabob Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "14.70",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "31.00",
+        "line_total": "217.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "302.50"
+      }
+    ],
+    "grand_total": "770.75",
+    "received_by": "L Garcia"
+  },
+  "latency_s": 39.04,
+  "input_tokens": 1670,
+  "output_tokens": 289,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0032",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

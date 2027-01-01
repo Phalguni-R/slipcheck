@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0100",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\nSlip # F-73]!\n\nSupplier Green Valley Produce\nDate 05/30/2 026\n\nItem Qty Unit Price Total\n\nGround Beef lb $20 26,00-\n\nRomaine LettuCe case 32.00 64.00\nLarge Eggs case %.00 132.00\n\nGrandTotal 22 2.00\n\n",
+  "latency_s": 0.15
+}

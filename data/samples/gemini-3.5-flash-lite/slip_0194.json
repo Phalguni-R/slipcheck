@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "H-1134",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "02/16/2026",
+    "items": [
+      {
+        "description": "Roma Tomatos",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "2",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "120.00",
+        "line_total": "960.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "38.50"
+      }
+    ],
+    "grand_total": "1380.10",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.72,
+  "input_tokens": 1155,
+  "output_tokens": 391,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0194",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

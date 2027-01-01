@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0091",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip #\nSupplier\n\nDate\n\nitem dty Price\n\nGrand Total\n\nReceived by L. GavciB\n\nTotal\n\n5.20\n\n346.50\n\n",
+  "latency_s": 0.15
+}

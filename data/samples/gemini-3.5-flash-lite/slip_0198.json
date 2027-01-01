@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "H-5828",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "12/23/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "1675.00",
+        "line_total": "15075.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "250.80"
+      }
+    ],
+    "grand_total": "15348.90",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.09,
+  "input_tokens": 1155,
+  "output_tokens": 271,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0198",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

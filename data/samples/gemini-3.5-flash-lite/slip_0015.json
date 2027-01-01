@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "F-1452",
+    "supplier": "Green valley Produce",
+    "delivery_date": "05/14/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "4",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "3200.00",
+        "line_total": "12800.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "57.20"
+      }
+    ],
+    "grand_total": "12938.20",
+    "received_by": "L Garcia"
+  },
+  "latency_s": 4.59,
+  "input_tokens": 1155,
+  "output_tokens": 327,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0015",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

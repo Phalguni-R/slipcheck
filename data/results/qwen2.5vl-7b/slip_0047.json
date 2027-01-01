@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "D-8046",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "04/27/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "33.50"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "76.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "10",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "56.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      }
+    ],
+    "grand_total": "785.40",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 54.35,
+  "input_tokens": 1670,
+  "output_tokens": 486,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0047",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

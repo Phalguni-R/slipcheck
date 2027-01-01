@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "H-8499",
+    "supplier": "Empire Dary Co",
+    "delivery_date": "02/27/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "32.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "116.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "3",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "27.75"
+      }
+    ],
+    "grand_total": "190.60",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.46,
+  "input_tokens": 1155,
+  "output_tokens": 325,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0289",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

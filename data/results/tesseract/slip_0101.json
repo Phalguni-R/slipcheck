@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0101",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # -\nSupplier\n\nDate\n\nItem Qty Init rice Total\n\nGrand Total <\u00a202.b<\n\nReceived by L. barcin\n\n",
+  "latency_s": 0.14
+}

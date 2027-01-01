@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "C-9743",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "03/04/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "3.85"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "7.20"
+      },
+      {
+        "description": "Granulated Suger",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      }
+    ],
+    "grand_total": "333.55",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.74,
+  "input_tokens": 1155,
+  "output_tokens": 324,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0257",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "B-7142",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "01/15/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "9.90"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "107.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "46.80"
+      }
+    ],
+    "grand_total": "291.00",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 3.96,
+  "input_tokens": 1155,
+  "output_tokens": 382,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0061",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "G-7859",
+    "supplier": "Buffalo wholesale grocers",
+    "delivery_date": "12/21/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "11",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "61.60"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "10",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "315.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "166.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "87.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "38.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "205.20"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "59.40"
+      }
+    ],
+    "grand_total": "965.50",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 5.07,
+  "input_tokens": 1155,
+  "output_tokens": 563,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0159",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

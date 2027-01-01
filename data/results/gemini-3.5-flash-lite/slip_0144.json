@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "B-8192",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "06/23/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "5",
+        "unit": "CASE",
+        "unit_price": "27.50",
+        "line_total": "137.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "4",
+        "unit": "CASE",
+        "unit_price": "18.50",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "8",
+        "unit": "CASE",
+        "unit_price": "38.00",
+        "line_total": "304.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "CASE",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "11",
+        "unit": "CASE",
+        "unit_price": "40.00",
+        "line_total": "440.00"
+      }
+    ],
+    "grand_total": "1175.50",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 4.73,
+  "input_tokens": 1155,
+  "output_tokens": 386,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0144",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

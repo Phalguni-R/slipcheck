@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0082",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # A-2465\n\nSupplier Erie Meat & Poultry\n\nDate 10/21/2026\n\nItem Qty Unit Price Total\n\nGranulated Sugar bag 22.80 136.80\n\nBocmati Rice 12 bag 27.00 348.00\n\nConolo. Oil jug 39.50 252.00\n\nRoma Tomatoes case 18-50 37.00\n\nGrandTotal 773.80\n\nReceived by A. Chen\n\n",
+  "latency_s": 0.19
+}

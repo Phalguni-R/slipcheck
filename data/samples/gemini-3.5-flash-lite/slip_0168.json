@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "D-2877",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "12/10/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "283.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "36.50"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      }
+    ],
+    "grand_total": "771.00",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 3.46,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0168",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

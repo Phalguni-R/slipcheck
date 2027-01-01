@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "A-3295",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "05/29/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "42.35"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "1",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "31.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "116.00"
+      }
+    ],
+    "grand_total": "484.85",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.64,
+  "input_tokens": 1155,
+  "output_tokens": 386,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0090",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "C-9674",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "07/23/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "54.75"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "7.70"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "3200.00",
+        "line_total": "12800.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      }
+    ],
+    "grand_total": "13181.45",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 3.75,
+  "input_tokens": 1155,
+  "output_tokens": 331,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0068",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

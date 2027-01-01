@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0005",
+  "model": "tesseract",
+  "difficulty": "extreme",
+  "text": "DELIVERY SLIP\nF-90005\nGreen Valley Produce\n02/27/2026\n\nAll Purpose Flow\nCanola OF\n\nGreen Be\nHeavy Cream\n\nChicken Breast\n\nS. Kim\n\n",
+  "latency_s": 0.14
+}

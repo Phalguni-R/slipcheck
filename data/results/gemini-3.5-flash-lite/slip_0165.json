@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "A-2072",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "12/10/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "98.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "9",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "50.40"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "160.00"
+      }
+    ],
+    "grand_total": "955.00",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.62,
+  "input_tokens": 1155,
+  "output_tokens": 445,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0165",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "E-7798",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "09/17/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "200.75"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "12",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "378.00"
+      }
+    ],
+    "grand_total": "931.85",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 50.0,
+  "input_tokens": 1670,
+  "output_tokens": 436,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0034",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

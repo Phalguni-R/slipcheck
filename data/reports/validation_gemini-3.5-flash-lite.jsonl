@@ -1,0 +1,300 @@
+{"slip_id": "slip_0000", "difficulty": "medium", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-7924'"}]}
+{"slip_id": "slip_0001", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0002", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0003", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0004", "difficulty": "clean", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-8668'"}, {"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 15.40, catalog price 14.00"}]}
+{"slip_id": "slip_0005", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0006", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'D-607'"}]}
+{"slip_id": "slip_0007", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 3200.00, catalog price 32.00"}]}
+{"slip_id": "slip_0008", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 39.38, catalog price 31.50"}]}
+{"slip_id": "slip_0009", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0010", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '8-2113'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 4.81, catalog price 3.85"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 292.85, but grand total says 392.85"}]}
+{"slip_id": "slip_0011", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 5.12, catalog price 4.10"}]}
+{"slip_id": "slip_0012", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0013", "difficulty": "extreme", "flags": [{"rule": "line_math", "fields": [["quantity", 7], ["unit_price", 7], ["line_total", 7]], "message": "row 8: 3 x 9.25 = 27.75, but slip says 32.75"}]}
+{"slip_id": "slip_0014", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0015", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 3200.00, catalog price 32.00"}]}
+{"slip_id": "slip_0016", "difficulty": "medium", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 785.50, but grand total says 885.50"}]}
+{"slip_id": "slip_0017", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0018", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'D-389'"}, {"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 1 x 24.60 = 24.60, but slip says 27.60"}, {"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Shredded Mozzarela' looks like catalog item 'Shredded Mozzarella'"}, {"rule": "item_spelling", "fields": [["description", 4]], "message": "row 5: 'Yelow Onions' looks like catalog item 'Yellow Onions'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 7]], "message": "row 8: price 3.150, catalog price 31.50"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 272.70, but grand total says 629.00"}]}
+{"slip_id": "slip_0019", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0020", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0021", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0022", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0023", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'D-369'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2]], "message": "lines add up to 426.80, but grand total says 427.80"}]}
+{"slip_id": "slip_0024", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 6.50, catalog price 5.20"}]}
+{"slip_id": "slip_0025", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0026", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0027", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'D-684'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 6.75, catalog price 16.75"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 820.30, but grand total says 870.30"}]}
+{"slip_id": "slip_0028", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0029", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '64831'"}, {"rule": "unit_mismatch", "fields": [["unit", 0]], "message": "row 1: unit 'pt', catalog says 'qt'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 5]], "message": "row 6: price 5.44, catalog price 4.95"}]}
+{"slip_id": "slip_0030", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0031", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0032", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-1101'"}]}
+{"slip_id": "slip_0033", "difficulty": "extreme", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 1 x 27.50 = 27.50, but slip says 32.50"}, {"rule": "unit_mismatch", "fields": [["unit", 1]], "message": "row 2: unit 'ct', catalog says 'qt'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 8.25, catalog price 18.25"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 609.15, but grand total says 889.15"}]}
+{"slip_id": "slip_0034", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0035", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0036", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0037", "difficulty": "medium", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 12 x 22.80 = 273.60, but slip says 274.60"}]}
+{"slip_id": "slip_0038", "difficulty": "extreme", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Empire Dary Co.' is not a known supplier"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 43.70, catalog price 38.00"}]}
+{"slip_id": "slip_0039", "difficulty": "hard", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 577.70, but grand total says 587.70"}]}
+{"slip_id": "slip_0040", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0041", "difficulty": "extreme", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 216.20, but grand total says 316.20"}]}
+{"slip_id": "slip_0042", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0043", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0044", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0045", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0046", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0047", "difficulty": "hard", "flags": [{"rule": "item_spelling", "fields": [["description", 7]], "message": "row 8: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0048", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 5]], "message": "row 6: price 1.32, catalog price 1.20"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 934.66, but grand total says 1034.66"}]}
+{"slip_id": "slip_0049", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0050", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0051", "difficulty": "extreme", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 1 x 24.60 = 24.60, but slip says 270.60"}]}
+{"slip_id": "slip_0052", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0053", "difficulty": "hard", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Empire Dary Co.' is not a known supplier"}]}
+{"slip_id": "slip_0054", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 3800.00, catalog price 38.00"}]}
+{"slip_id": "slip_0055", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 2460.00, catalog price 24.60"}]}
+{"slip_id": "slip_0056", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0057", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 7.00, catalog price 5.60"}]}
+{"slip_id": "slip_0058", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0059", "difficulty": "clean", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-8170'"}]}
+{"slip_id": "slip_0060", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0061", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0062", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 495.00, catalog price 4.95"}]}
+{"slip_id": "slip_0063", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0064", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 4.72, catalog price 4.10"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 377.28, but grand total says 378.28"}]}
+{"slip_id": "slip_0065", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 35.20, catalog price 32.00"}]}
+{"slip_id": "slip_0066", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '8-7955'"}]}
+{"slip_id": "slip_0067", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0068", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 3200.00, catalog price 32.00"}]}
+{"slip_id": "slip_0069", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0070", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0071", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 36.80, catalog price 32.00"}]}
+{"slip_id": "slip_0072", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0073", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0074", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0075", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0076", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0077", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0078", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 410.00, catalog price 4.10"}]}
+{"slip_id": "slip_0079", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0080", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0081", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0082", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0083", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 2900.00, catalog price 29.00"}]}
+{"slip_id": "slip_0084", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0085", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 2.30, catalog price 22.80"}, {"rule": "line_math", "fields": [["quantity", 1], ["unit_price", 1], ["line_total", 1]], "message": "row 2: 5 x 18.25 = 91.25, but slip says 92.25"}, {"rule": "line_math", "fields": [["quantity", 4], ["unit_price", 4], ["line_total", 4]], "message": "row 5: 6 x 140.00 = 840.00, but slip says 140.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 140.00, catalog price 14.00"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 605.65, but grand total says 415.65"}]}
+{"slip_id": "slip_0086", "difficulty": "extreme", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Green Valey Produce' is not a known supplier"}]}
+{"slip_id": "slip_0087", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 4.43, catalog price 3.85"}, {"rule": "item_spelling", "fields": [["description", 4]], "message": "row 5: 'Cilantero' looks like catalog item 'Cilantro'"}]}
+{"slip_id": "slip_0088", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0089", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Chiken Breast' looks like catalog item 'Chicken Breast'"}]}
+{"slip_id": "slip_0090", "difficulty": "medium", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 474.85, but grand total says 484.85"}]}
+{"slip_id": "slip_0091", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0092", "difficulty": "hard", "flags": [{"rule": "line_math", "fields": [["quantity", 7], ["unit_price", 7], ["line_total", 7]], "message": "row 8: 3 x 9.25 = 27.75, but slip says 32.75"}]}
+{"slip_id": "slip_0093", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0094", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0095", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 4.81, catalog price 3.85"}, {"rule": "item_spelling", "fields": [["description", 6]], "message": "row 7: 'Green Bell Pepers' looks like catalog item 'Green Bell Peppers'"}]}
+{"slip_id": "slip_0096", "difficulty": "hard", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 783.95, but grand total says 793.95"}]}
+{"slip_id": "slip_0097", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0098", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 510.45, but grand total says 610.45"}]}
+{"slip_id": "slip_0099", "difficulty": "medium", "flags": [{"rule": "item_spelling", "fields": [["description", 6]], "message": "row 7: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0100", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0101", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0102", "difficulty": "medium", "flags": [{"rule": "line_math", "fields": [["quantity", 3], ["unit_price", 3], ["line_total", 3]], "message": "row 4: 1 x 4.10 = 4.10, but slip says 45.10"}]}
+{"slip_id": "slip_0103", "difficulty": "extreme", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 1035.85, but grand total says 1135.85"}]}
+{"slip_id": "slip_0104", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0105", "difficulty": "medium", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2]], "message": "lines add up to 532.60, but grand total says 533.60"}]}
+{"slip_id": "slip_0106", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0107", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0108", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0109", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0110", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-6502'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 477.60, but grand total says 487.60"}]}
+{"slip_id": "slip_0111", "difficulty": "clean", "flags": [{"rule": "line_math", "fields": [["quantity", 4], ["unit_price", 4], ["line_total", 4]], "message": "row 5: 3 x 3.85 = 11.55, but slip says 1.55"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 511.25, but grand total says 521.25"}]}
+{"slip_id": "slip_0112", "difficulty": "hard", "flags": [{"rule": "line_math", "fields": [["quantity", 1], ["unit_price", 1], ["line_total", 1]], "message": "row 2: 6 x 22.40 = 134.40, but slip says 133.40"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 22.40, catalog price 21.40"}]}
+{"slip_id": "slip_0113", "difficulty": "medium", "flags": [{"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Green Bell Pepers' looks like catalog item 'Green Bell Peppers'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 5]], "message": "row 6: price 1.32, catalog price 1.20"}]}
+{"slip_id": "slip_0114", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Green Bell Pepers' looks like catalog item 'Green Bell Peppers'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 1196.05, but grand total says 196.05"}]}
+{"slip_id": "slip_0115", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0116", "difficulty": "hard", "flags": [{"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Garic Peeled' looks like catalog item 'Garlic Peeled'"}]}
+{"slip_id": "slip_0117", "difficulty": "extreme", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Buffab Wholesale Grocers' is not a known supplier"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 6.75, catalog price 16.75"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2]], "message": "lines add up to 359.55, but grand total says 369.55"}]}
+{"slip_id": "slip_0118", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0119", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 3]], "message": "row 4: 'Roma Tomatos' looks like catalog item 'Roma Tomatoes'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 28.50, catalog price 22.80"}]}
+{"slip_id": "slip_0120", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0121", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 1.50, catalog price 1.20"}]}
+{"slip_id": "slip_0122", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0123", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0124", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '64879'"}]}
+{"slip_id": "slip_0125", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0126", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 5.72, catalog price 5.20"}, {"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Basmatti Rice' looks like catalog item 'Basmati Rice'"}]}
+{"slip_id": "slip_0127", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 11.56, catalog price 9.25"}]}
+{"slip_id": "slip_0128", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0129", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0130", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0131", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 0]], "message": "row 1: 'Grandated Sugar' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0132", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0133", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Romain Lettuce' looks like catalog item 'Romaine Lettuce'"}]}
+{"slip_id": "slip_0134", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 19.26, catalog price 16.75"}, {"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0135", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0136", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 5]], "message": "row 6: 'Shredded Mozzarela' looks like catalog item 'Shredded Mozzarella'"}]}
+{"slip_id": "slip_0137", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0138", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0139", "difficulty": "hard", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Erie Meat & Poutry' is not a known supplier"}]}
+{"slip_id": "slip_0140", "difficulty": "hard", "flags": [{"rule": "item_spelling", "fields": [["description", 4]], "message": "row 5: 'Green Bell Pepers' looks like catalog item 'Green Bell Peppers'"}]}
+{"slip_id": "slip_0141", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 30.75, catalog price 24.60"}]}
+{"slip_id": "slip_0142", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0143", "difficulty": "medium", "flags": [{"rule": "item_spelling", "fields": [["description", 0]], "message": "row 1: 'Cilantero' looks like catalog item 'Cilantro'"}]}
+{"slip_id": "slip_0144", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 40.00, catalog price 32.00"}]}
+{"slip_id": "slip_0145", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0146", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 3]], "message": "row 4: 'Shredded Mozzarela' looks like catalog item 'Shredded Mozzarella'"}]}
+{"slip_id": "slip_0147", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0148", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 18.42, catalog price 16.75"}]}
+{"slip_id": "slip_0149", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 23.54, catalog price 21.40"}]}
+{"slip_id": "slip_0150", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0151", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0152", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 1825.00, catalog price 18.25"}]}
+{"slip_id": "slip_0153", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 120.00, catalog price 1.20"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 31.90, catalog price 29.00"}]}
+{"slip_id": "slip_0154", "difficulty": "hard", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Buffab Wholesale Grocers' is not a known supplier"}, {"rule": "item_spelling", "fields": [["description", 3]], "message": "row 4: 'Romane Lettuce' looks like catalog item 'Romaine Lettuce'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 40.00, catalog price 32.00"}]}
+{"slip_id": "slip_0155", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0156", "difficulty": "extreme", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 8 x 18.00 = 144.00, but slip says 104.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 18.00, catalog price 38.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 20.99, catalog price 18.25"}, {"rule": "unit_mismatch", "fields": [["unit", 5]], "message": "row 6: unit 'pt', catalog says 'qt'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 672.57, but grand total says 772.57"}]}
+{"slip_id": "slip_0157", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'H6439'"}]}
+{"slip_id": "slip_0158", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 26.75, catalog price 21.40"}]}
+{"slip_id": "slip_0159", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0160", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0161", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 7]], "message": "row 8: 'Green Bell Pepers' looks like catalog item 'Green Bell Peppers'"}]}
+{"slip_id": "slip_0162", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Shredded Mozzarela' looks like catalog item 'Shredded Mozzarella'"}]}
+{"slip_id": "slip_0163", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0164", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0165", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0166", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0167", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 31.62, catalog price 27.50"}]}
+{"slip_id": "slip_0168", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0169", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0170", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'granubated sugar' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0171", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0172", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 2460.00, catalog price 24.60"}]}
+{"slip_id": "slip_0173", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0174", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0175", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0176", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0177", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 385.00, catalog price 3.85"}]}
+{"slip_id": "slip_0178", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0179", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 23.12, catalog price 18.50"}]}
+{"slip_id": "slip_0180", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0181", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '64907'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 2900.00, catalog price 29.00"}, {"rule": "line_math", "fields": [["quantity", 5], ["unit_price", 5], ["line_total", 5]], "message": "row 6: 1 x 37.00 = 37.00, but slip says 187.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 5]], "message": "row 6: price 37.00, catalog price 31.50"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6]], "message": "lines add up to 15148.80, but grand total says 15150.80"}]}
+{"slip_id": "slip_0182", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0183", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0184", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0185", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0186", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0187", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 39.38, catalog price 31.50"}]}
+{"slip_id": "slip_0188", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0189", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0190", "difficulty": "extreme", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 424.25, but grand total says 434.25"}]}
+{"slip_id": "slip_0191", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 47.50, catalog price 38.00"}]}
+{"slip_id": "slip_0192", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-6634'"}]}
+{"slip_id": "slip_0193", "difficulty": "clean", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6]], "message": "lines add up to 671.35, but grand total says 771.35"}]}
+{"slip_id": "slip_0194", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 0]], "message": "row 1: 'Roma Tomatos' looks like catalog item 'Roma Tomatoes'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 120.00, catalog price 1.20"}]}
+{"slip_id": "slip_0195", "difficulty": "hard", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Green Valey Produce' is not a known supplier"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 319.10, but grand total says 334.10"}]}
+{"slip_id": "slip_0196", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-6516'"}]}
+{"slip_id": "slip_0197", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0198", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 1675.00, catalog price 16.75"}]}
+{"slip_id": "slip_0199", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0200", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0201", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 5]], "message": "row 6: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0202", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 2.30, catalog price 22.80"}]}
+{"slip_id": "slip_0203", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0204", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0205", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-8300'"}]}
+{"slip_id": "slip_0206", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0207", "difficulty": "medium", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-2405'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 549.10, but grand total says 550.10"}]}
+{"slip_id": "slip_0208", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0209", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0210", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 495.00, catalog price 4.95"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 1.85, catalog price 18.25"}]}
+{"slip_id": "slip_0211", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0212", "difficulty": "clean", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 721.05, but grand total says 731.05"}]}
+{"slip_id": "slip_0213", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0214", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "item_spelling", "fields": [["description", 7]], "message": "row 8: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0215", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0216", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0217", "difficulty": "clean", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '11-4897'"}, {"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Cilantero' looks like catalog item 'Cilantro'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 15.40, catalog price 14.00"}, {"rule": "line_math", "fields": [["quantity", 4], ["unit_price", 4], ["line_total", 4]], "message": "row 5: 5 x 4.95 = 24.75, but slip says 29.75"}]}
+{"slip_id": "slip_0218", "difficulty": "hard", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 909.75, but grand total says 919.75"}]}
+{"slip_id": "slip_0219", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0220", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 2750.00, catalog price 27.50"}, {"rule": "item_spelling", "fields": [["description", 5]], "message": "row 6: 'Romain Lettuce' looks like catalog item 'Romaine Lettuce'"}]}
+{"slip_id": "slip_0221", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0222", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0223", "difficulty": "medium", "flags": [{"rule": "line_math", "fields": [["quantity", 2], ["unit_price", 2], ["line_total", 2]], "message": "row 3: 2 x 31.50 = 63.00, but slip says 73.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 1825.00, catalog price 18.25"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6]], "message": "lines add up to 15199.40, but grand total says 15209.40"}]}
+{"slip_id": "slip_0224", "difficulty": "clean", "flags": [{"rule": "line_math", "fields": [["quantity", 4], ["unit_price", 4], ["line_total", 4]], "message": "row 5: 7 x 4.80 = 33.60, but slip says 33.70"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 4.80, catalog price 4.10"}]}
+{"slip_id": "slip_0225", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0226", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0227", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 36.80, catalog price 32.00"}]}
+{"slip_id": "slip_0228", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '8-6530'"}, {"rule": "unit_mismatch", "fields": [["unit", 1]], "message": "row 2: unit 'pt', catalog says 'qt'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 12.80, catalog price 22.80"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 1001.70, but grand total says 1040.70"}]}
+{"slip_id": "slip_0229", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0230", "difficulty": "hard", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 21.28, catalog price 18.50"}]}
+{"slip_id": "slip_0231", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 18.42, catalog price 16.75"}]}
+{"slip_id": "slip_0232", "difficulty": "extreme", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5]], "message": "lines add up to 646.00, but grand total says 647.00"}]}
+{"slip_id": "slip_0233", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 6]], "message": "row 7: 'Basmatti Rice' looks like catalog item 'Basmati Rice'"}]}
+{"slip_id": "slip_0234", "difficulty": "clean", "flags": [{"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2]], "message": "lines add up to 291.20, but grand total says 301.20"}]}
+{"slip_id": "slip_0235", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0236", "difficulty": "hard", "flags": [{"rule": "line_math", "fields": [["quantity", 2], ["unit_price", 2], ["line_total", 2]], "message": "row 3: 3 x 44.00 = 132.00, but slip says 137.00"}]}
+{"slip_id": "slip_0237", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 426.90, but grand total says 427.90"}]}
+{"slip_id": "slip_0238", "difficulty": "medium", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got 'c-5150'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 28.50, catalog price 22.80"}]}
+{"slip_id": "slip_0239", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0240", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0241", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 21.28, catalog price 18.50"}]}
+{"slip_id": "slip_0242", "difficulty": "clean", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-4817'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 3200.00, catalog price 32.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 11.56, catalog price 9.25"}]}
+{"slip_id": "slip_0243", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 0]], "message": "row 1: 'Chiken Breast' looks like catalog item 'Chicken Breast'"}]}
+{"slip_id": "slip_0244", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '8548'"}, {"rule": "bad_date", "fields": [["delivery_date", null]], "message": "date is not valid: '12/22/2016'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 6.60, catalog price 5.60"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 4]], "message": "row 5: price 1.50, catalog price 1.20"}]}
+{"slip_id": "slip_0245", "difficulty": "clean", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Eric Meat & Poultry' is not a known supplier"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 925.00, catalog price 9.25"}]}
+{"slip_id": "slip_0246", "difficulty": "medium", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 33.35, catalog price 29.00"}]}
+{"slip_id": "slip_0247", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0248", "difficulty": "hard", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-1525'"}]}
+{"slip_id": "slip_0249", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0250", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "line_math", "fields": [["quantity", 3], ["unit_price", 3], ["line_total", 3]], "message": "row 4: 4 x 32.00 = 128.00, but slip says 133.00"}]}
+{"slip_id": "slip_0251", "difficulty": "hard", "flags": [{"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0252", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0253", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0254", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 808.85, but grand total says 818.85"}]}
+{"slip_id": "slip_0255", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 3.15, catalog price 3.85"}]}
+{"slip_id": "slip_0256", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0257", "difficulty": "extreme", "flags": [{"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Granulated Suger' looks like catalog item 'Granulated Sugar'"}]}
+{"slip_id": "slip_0258", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0259", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 36.22, catalog price 31.50"}]}
+{"slip_id": "slip_0260", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0261", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0262", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0263", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0264", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 495.00, catalog price 4.95"}]}
+{"slip_id": "slip_0265", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0266", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "item_spelling", "fields": [["description", 1]], "message": "row 2: 'Roma Tomatos' looks like catalog item 'Roma Tomatoes'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 407.10, but grand total says 417.10"}]}
+{"slip_id": "slip_0267", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 23.12, catalog price 18.50"}]}
+{"slip_id": "slip_0268", "difficulty": "clean", "flags": [{"rule": "item_spelling", "fields": [["description", 6]], "message": "row 7: 'Roma Tomatos' looks like catalog item 'Roma Tomatoes'"}]}
+{"slip_id": "slip_0269", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 5.98, catalog price 5.20"}]}
+{"slip_id": "slip_0270", "difficulty": "hard", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 21.28, catalog price 18.50"}]}
+{"slip_id": "slip_0271", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0272", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0273", "difficulty": "extreme", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 9 x 6.75 = 60.75, but slip says 50.75"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 6.75, catalog price 16.75"}, {"rule": "item_spelling", "fields": [["description", 4]], "message": "row 5: 'Shredded Mozzarela' looks like catalog item 'Shredded Mozzarella'"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 5]], "message": "row 6: price 3.62, catalog price 27.50"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 6]], "message": "row 7: price 19.50, catalog price 18.50"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 744.30, but grand total says 727.30"}]}
+{"slip_id": "slip_0274", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0275", "difficulty": "medium", "flags": [{"rule": "item_spelling", "fields": [["description", 2]], "message": "row 3: 'Shredded Mozarella' looks like catalog item 'Shredded Mozzarella'"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3]], "message": "lines add up to 375.30, but grand total says 475.30"}]}
+{"slip_id": "slip_0276", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-978'"}, {"rule": "unknown_receiver", "fields": [["received_by", null]], "message": "'M. Ross' is not on the staff list"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 18.25, catalog price 16.75"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4]], "message": "lines add up to 276.55, but grand total says 442.55"}]}
+{"slip_id": "slip_0277", "difficulty": "clean", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}]}
+{"slip_id": "slip_0278", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0279", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0280", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0281", "difficulty": "extreme", "flags": []}
+{"slip_id": "slip_0282", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0283", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0284", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 55.00, catalog price 44.00"}, {"rule": "line_math", "fields": [["quantity", 3], ["unit_price", 3], ["line_total", 3]], "message": "row 4: 11 x 4.95 = 54.45, but slip says 54.50"}]}
+{"slip_id": "slip_0285", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 10.18, catalog price 9.25"}]}
+{"slip_id": "slip_0286", "difficulty": "medium", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 16.10, catalog price 14.00"}]}
+{"slip_id": "slip_0287", "difficulty": "extreme", "flags": [{"rule": "missing_signature", "fields": [["received_by", null]], "message": "no one signed for this delivery"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 28.50, catalog price 22.80"}]}
+{"slip_id": "slip_0288", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0289", "difficulty": "hard", "flags": [{"rule": "unknown_supplier", "fields": [["supplier", null]], "message": "'Empire Dary Co' is not a known supplier"}]}
+{"slip_id": "slip_0290", "difficulty": "clean", "flags": [{"rule": "line_math", "fields": [["quantity", 0], ["unit_price", 0], ["line_total", 0]], "message": "row 1: 3 x 3.85 = 11.55, but slip says 21.55"}]}
+{"slip_id": "slip_0291", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 0]], "message": "row 1: price 88.00, catalog price 32.00"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 2]], "message": "row 3: price 1400.00, catalog price 14.00"}]}
+{"slip_id": "slip_0292", "difficulty": "extreme", "flags": [{"rule": "slip_number_format", "fields": [["slip_number", null]], "message": "expected a slip number like 'C-1234', got '6-6080'"}]}
+{"slip_id": "slip_0293", "difficulty": "clean", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 24.61, catalog price 21.40"}]}
+{"slip_id": "slip_0294", "difficulty": "clean", "flags": []}
+{"slip_id": "slip_0295", "difficulty": "clean", "flags": [{"rule": "line_math", "fields": [["quantity", 4], ["unit_price", 4], ["line_total", 4]], "message": "row 5: 8 x 29.00 = 232.00, but slip says 233.00"}, {"rule": "grand_total_sum", "fields": [["grand_total", null], ["line_total", 0], ["line_total", 1], ["line_total", 2], ["line_total", 3], ["line_total", 4], ["line_total", 5], ["line_total", 6], ["line_total", 7]], "message": "lines add up to 1595.45, but grand total says 1695.45"}]}
+{"slip_id": "slip_0296", "difficulty": "medium", "flags": [{"rule": "unknown_receiver", "fields": [["received_by", null]], "message": "'C. Garcia' is not on the staff list"}, {"rule": "price_vs_catalog", "fields": [["unit_price", 3]], "message": "row 4: price 28.29, catalog price 24.60"}]}
+{"slip_id": "slip_0297", "difficulty": "medium", "flags": []}
+{"slip_id": "slip_0298", "difficulty": "hard", "flags": []}
+{"slip_id": "slip_0299", "difficulty": "extreme", "flags": [{"rule": "price_vs_catalog", "fields": [["unit_price", 1]], "message": "row 2: price 50.60, catalog price 44.00"}]}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0099",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\nSlip # F-64909\n\nsupplier Green Valley Produce\nDate 02/16/2026\n\nitem Qty Unit Price\nbag 14.00\ncase 38.00\ngt 5.60\nbag 18.25\ncase 27.50\ngal 4.10\nbag 22.30\n\nYellow Onions\nLemons\n\nHeavy Cream\nAll Purpose Flour\n\nGreen Bell Peppers\nWhole Milk\n\nGranulated Suger\n\n3\n4g\n6\n9\n7\n7\n3\n\nTotal\n\nN2.00\n152.00\n33.60\n164.25\n192.50\n23.70\n\n63.40\n\nGrand Total 751.4S\n\nReceived by M. Rossi\n\n",
+  "latency_s": 0.18
+}

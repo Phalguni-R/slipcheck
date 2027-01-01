@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0271",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # H-9270\n\nsupplier Niagara Fresh Distributors\n\nDate 10/05/2026\n\nItem Unit Price Total\n\nCilantro bunch 1,20 3.60\nLemons case 38.00 190.00\n\nHeavy Cream 0 gt S.60 56.00\n\nGrand Total 24960\n\nReceived by A. Chen\n\n",
+  "latency_s": 0.2
+}

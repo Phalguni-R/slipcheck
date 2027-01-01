@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "B-2200",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "04/20/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "5.12",
+        "line_total": "51.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "5",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "46.25"
+      }
+    ],
+    "grand_total": "1080.55",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.85,
+  "input_tokens": 1155,
+  "output_tokens": 451,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0011",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

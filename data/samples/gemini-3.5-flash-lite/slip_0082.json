@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "A-2465",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "10/21/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "136.80"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "348.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      }
+    ],
+    "grand_total": "773.80",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 3.04,
+  "input_tokens": 1155,
+  "output_tokens": 328,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0082",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

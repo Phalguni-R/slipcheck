@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "H-6439",
+    "supplier": "Buffab Wholesale Grocers",
+    "delivery_date": "1/14/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "9.90"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "140.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "182.50"
+      }
+    ],
+    "grand_total": "332.40",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 1.9,
+  "input_tokens": 1155,
+  "output_tokens": 266,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0157",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

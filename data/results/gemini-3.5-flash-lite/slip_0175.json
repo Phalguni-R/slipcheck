@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "H-3794",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "07/30/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "3.85"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "42.00"
+      }
+    ],
+    "grand_total": "255.05",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.75,
+  "input_tokens": 1155,
+  "output_tokens": 325,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0175",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

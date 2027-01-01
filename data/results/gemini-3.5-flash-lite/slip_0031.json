@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "A-5415",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "01/21/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "38.50"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "330.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "146.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "33.50"
+      }
+    ],
+    "grand_total": "826.00",
+    "received_by": null
+  },
+  "latency_s": 4.28,
+  "input_tokens": 1155,
+  "output_tokens": 505,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0031",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "H-9633",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "06/07/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "256.00"
+      }
+    ],
+    "grand_total": "719.10",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.9,
+  "input_tokens": 1155,
+  "output_tokens": 269,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0051",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

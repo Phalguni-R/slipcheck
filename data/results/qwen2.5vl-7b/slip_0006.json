@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "D-607",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "12/10/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.90",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "221.40"
+      }
+    ],
+    "grand_total": "745.60",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 39.63,
+  "input_tokens": 1670,
+  "output_tokens": 330,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0006",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

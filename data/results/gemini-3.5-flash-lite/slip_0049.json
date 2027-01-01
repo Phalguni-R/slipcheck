@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "A-5381",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "04/03/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "20.80"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "484.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "19.80"
+      }
+    ],
+    "grand_total": "1049.90",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.11,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0049",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "B-5720",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "06/04/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "495.00",
+        "line_total": "1485.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "348.00"
+      }
+    ],
+    "grand_total": "2081.50",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.81,
+  "input_tokens": 1155,
+  "output_tokens": 388,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0062",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

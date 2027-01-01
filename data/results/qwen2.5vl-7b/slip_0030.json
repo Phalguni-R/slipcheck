@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "E-4241",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "02/28/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "57.20"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "58.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "4",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "192.60"
+      }
+    ],
+    "grand_total": "548.60",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 49.92,
+  "input_tokens": 1670,
+  "output_tokens": 433,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0030",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "medium"
+}

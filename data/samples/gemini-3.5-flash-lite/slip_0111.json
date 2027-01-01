@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "G-8405",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "11/21/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "107.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "1.55"
+      }
+    ],
+    "grand_total": "521.25",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.73,
+  "input_tokens": 1155,
+  "output_tokens": 384,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0111",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "B-4063",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "09/21/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "159.60"
+      },
+      {
+        "description": "Shredded Mozzarela",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "235.40"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "31.20"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "32.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "1",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "9.25"
+      }
+    ],
+    "grand_total": "994.45",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 5.47,
+  "input_tokens": 1155,
+  "output_tokens": 508,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0162",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

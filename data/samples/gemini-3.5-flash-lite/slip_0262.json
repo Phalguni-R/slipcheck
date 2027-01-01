@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "B-6927",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "09/04/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "42.35"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      }
+    ],
+    "grand_total": "507.60",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.12,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0262",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

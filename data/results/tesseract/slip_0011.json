@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0011",
+  "model": "tesseract",
+  "difficulty": "hard",
+  "text": "DELIVERY SLIP\n8-2200\nBuffalo Wholesale Grocers\n\n04/20/2026\n\nGrand Total 10%,\n\nS. Kim\n\n",
+  "latency_s": 0.13
+}

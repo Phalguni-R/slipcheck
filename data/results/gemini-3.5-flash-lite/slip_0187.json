@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "F-8972",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "05/09/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "12",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "19.25"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "91.20"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "39.38",
+        "line_total": "354.42"
+      }
+    ],
+    "grand_total": "514.07",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 3.83,
+  "input_tokens": 1155,
+  "output_tokens": 322,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0187",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

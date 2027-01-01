@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "C-4878",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "01/14/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "9",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "50.40"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      }
+    ],
+    "grand_total": "569.40",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 1.68,
+  "input_tokens": 1155,
+  "output_tokens": 263,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0070",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "C-2678",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "03/21/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "6",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "189.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "495.00",
+        "line_total": "2475.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      }
+    ],
+    "grand_total": "2705.20",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.22,
+  "input_tokens": 1155,
+  "output_tokens": 328,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0264",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

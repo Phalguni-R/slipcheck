@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "G-3703",
+    "supplier": "Magara Fresh Distributors",
+    "delivery_date": "09/09/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "9",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "50.40"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "224.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "264.00"
+      }
+    ],
+    "grand_total": "700.95",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 4.4,
+  "input_tokens": 1155,
+  "output_tokens": 443,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0288",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

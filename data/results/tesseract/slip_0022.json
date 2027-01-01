@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0022",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # G6-5133\n\nsupplier Green Valley Produce\n\nDate 08/29/2026\n\nItem Qty Unit Price Total\n\nCemons case 38.00 76.00\n\nWhole Milk ee\n\nAll Purpose Flour bag 18.25 127.75\n\nGrand Total 248.85\n\nReceived by D. Okafor\n\n",
+  "latency_s": 0.16
+}

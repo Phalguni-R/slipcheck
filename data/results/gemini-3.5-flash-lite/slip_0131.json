@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "C-8157",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "09/07/2026",
+    "items": [
+      {
+        "description": "Grandated Sugar",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "91.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "54.75"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "128.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "201.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "7.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "5.20"
+      }
+    ],
+    "grand_total": "500.05",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.61,
+  "input_tokens": 1155,
+  "output_tokens": 505,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0131",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

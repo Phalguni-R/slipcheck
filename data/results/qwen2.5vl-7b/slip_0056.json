@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "F-8792",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "03/09/2026",
+    "items": [
+      {
+        "description": "Basmati rice",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "58.00"
+      },
+      {
+        "description": "Large eggs",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "484.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      }
+    ],
+    "grand_total": "552.40",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 144.95,
+  "input_tokens": 1670,
+  "output_tokens": 228,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0056",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

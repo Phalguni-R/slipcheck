@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "6-8170",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "07/30/2026",
+    "items": [
+      {
+        "description": "shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "112.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "176.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "73.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "3",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "3.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      }
+    ],
+    "grand_total": "649.75",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.86,
+  "input_tokens": 1155,
+  "output_tokens": 565,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0059",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

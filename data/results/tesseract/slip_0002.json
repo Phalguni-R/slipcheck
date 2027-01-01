@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0002",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nC-9757\nErie Meat & Poultry\n05/06/2026\n\nSlip #\n\nSupplier\n\nDate\n\nItem Qty\n\nGranulated Sugar\n\nGround Beef\nCan ned Chickpeas\n\nReceived by l. Garcia\n\nUnit Price Total\n\nbag 22.80 71.20\n\nlb 5.20 10.40\n\neace 24.60 172.20\n\n273.80\n\nGrand Total\n\n",
+  "latency_s": 0.15
+}

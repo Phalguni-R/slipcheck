@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "F-9856",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "01/26/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "11",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "61.60"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "24.75"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "137.50"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "2",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "2.40"
+      }
+    ],
+    "grand_total": "355.40",
+    "received_by": null
+  },
+  "latency_s": 2.42,
+  "input_tokens": 1155,
+  "output_tokens": 553,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0225",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

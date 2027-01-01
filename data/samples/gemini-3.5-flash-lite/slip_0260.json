@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "F-2083",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "07/12/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "342.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "73.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      }
+    ],
+    "grand_total": "1091.50",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 4.38,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0260",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

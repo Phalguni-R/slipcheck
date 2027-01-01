@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "H-9864",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "11/13/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "7.70"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "150.75"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "250.80"
+      }
+    ],
+    "grand_total": "812.60",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.79,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0036",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

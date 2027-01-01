@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0185",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # F-113t\n\nsupplier _ Green Valley Produce\nDate 12/12/2026\n\nItem Qty Unit Price Total\n\nLarge Eggs case 44.00 396.00\n\nHeavy Cream gt 5.60 28.00\nRusset Potatoes bag 6.75 117.25\n\nGreen Bell Peppers : case 2t.50 110.00\n\nUnsalted Butter ; 4 4450\nCanned Chickpeas 3 case \u00ab24.60 _\u2014*32\u00ab.80\n\nGrand Total + 74.55\n\nReceived by ie Garcia\n\n",
+  "latency_s": 0.19
+}

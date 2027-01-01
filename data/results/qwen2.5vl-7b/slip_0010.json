@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "B-2113",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "05/01/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "4.81",
+        "line_total": "48.10"
+      }
+    ],
+    "grand_total": "392.85",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 41.28,
+  "input_tokens": 1670,
+  "output_tokens": 335,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0010",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

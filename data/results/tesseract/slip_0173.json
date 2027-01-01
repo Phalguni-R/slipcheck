@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0173",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # F-6653\n\nsupplier _ Empire Dairy Co.\n\nDate 09/04/2026\n\nItem\n\nQty\n\nUnit\n\nPrice\n\nTotal\n\nRomaine Lettuce\n\ncace\n\n32.00\n\n288.00\n\nGacmati Rice\n\n1\n\nbog\n\n29.00\n\n377.00\n\nWhole Milk\n\ngal\n\n4.10\n\n20.50\n\nHeavy Cream\n\n12\n\nqt\n\n5.60\n\n67.20\n\nCanola Oil\n\n149\n\n37.50\n\n15#.50\n\nCarge E9g\u00a2\n\n10\n\ncase\n\n44.00\n\n440.00\n\nReceived by M. Rose\n\nGrand Total\n\n4292.20\n\n",
+  "latency_s": 0.19
+}

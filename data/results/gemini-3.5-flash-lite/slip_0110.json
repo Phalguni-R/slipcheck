@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "6-6502",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "06/30/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "6",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "189.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "41.60"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "58.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "CASE",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "15.40"
+      }
+    ],
+    "grand_total": "487.60",
+    "received_by": "S Kim"
+  },
+  "latency_s": 4.39,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0110",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

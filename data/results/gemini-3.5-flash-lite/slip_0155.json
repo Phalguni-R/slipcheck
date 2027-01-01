@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "D-8895",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/06/2026",
+    "items": [
+      {
+        "description": "Yellow Onions",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "28.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "30.80"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "42.80"
+      }
+    ],
+    "grand_total": "246.10",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.37,
+  "input_tokens": 1155,
+  "output_tokens": 386,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0155",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

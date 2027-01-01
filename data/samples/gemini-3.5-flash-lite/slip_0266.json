@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "B-3028",
+    "supplier": "Buffalo wholesale Grocers",
+    "delivery_date": "04/16/2026",
+    "items": [
+      {
+        "description": "Canned ChickPeas",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Roma Tomatos",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "148.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "7",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "220.50"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      }
+    ],
+    "grand_total": "417.10",
+    "received_by": null
+  },
+  "latency_s": 4.27,
+  "input_tokens": 1155,
+  "output_tokens": 324,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0266",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

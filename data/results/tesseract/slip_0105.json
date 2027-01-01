@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0105",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # F-279]\n\nSupplier _ Evie Meat & Poultry\nDate 03/26/2026\n\nItem Qty Unit Price Total\n\nCanola oil 5 fa 3150\" 157.80\nChickey Breast lb 3.35 23.10\nLarge Eo9s case 94.00 352.00\n\nGrand Total $33.6 0\n\nReceived by L A Garcia\n\n",
+  "latency_s": 0.15
+}

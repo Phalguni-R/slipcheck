@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "E4907",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "04/10/2026",
+    "items": [
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "21.40"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "68.40"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "2",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "2.40"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "2900.00",
+        "line_total": "14500.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "308.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "6",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "189.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "11",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "61.60"
+      }
+    ],
+    "grand_total": "15150.80",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.11,
+  "input_tokens": 1155,
+  "output_tokens": 512,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0181",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

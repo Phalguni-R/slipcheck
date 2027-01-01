@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "C-5563",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "05/08/2026",
+    "items": [
+      {
+        "description": "Canola oil",
+        "quantity": "7",
+        "unit": "jug",
+        "unit_price": "39.38",
+        "line_total": "275.66"
+      },
+      {
+        "description": "Yellow onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "98.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "148.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "528.00"
+      }
+    ],
+    "grand_total": "1049.66",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.53,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0008",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "F-2791",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "03/26/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "352.00"
+      }
+    ],
+    "grand_total": "533.60",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.88,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0105",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

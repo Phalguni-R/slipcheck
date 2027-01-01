@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0019",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # -4914\n\nSupplier Niagara *FYesh Distributors\n\nDate 08/14/2026\n\nItem Qty _ Unit Price Total\n\nBasmati Rice bag 29.00 232.00\n\nUnsatred Butter iV) 4.95 $4.48\n\noranuiated Sugar bag 22.80 208.20\n\nCanola oil jug 31.50 283.50\n\nRom@ine Lettuce 10 case 32.00 320.00\n\nGanned Chickpeas , case 24.60 147.60\n\nGrandTotal 1242.35\n\nReceived by L. Sarcia\n\n",
+  "latency_s": 0.19
+}

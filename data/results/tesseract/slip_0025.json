@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0025",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # p-2419\n\nSupplier _ Niagara Fresh Distributors\n\nDate 03/19/2026\n\nItem Unit Price\nLar ge Eggs case 44.00\nCanned Chickpeas 24.60\nShredded Mozzarella 21.40\n\nHeavy Cream 5.60\n\nAUL Purpose Flour 48.25\n\nRoma Tomatoes case 18.50\n\nGrand Total\n\nReceivedby \u2014S, Kim\n\nTotal\n\n308,00\n196.80\n42.80\n34.20\n109.50\n203.50\n\n899.80\n\n",
+  "latency_s": 0.15
+}

@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "6-2405",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "01/28/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "6",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "33.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "6",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "6",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "189.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      }
+    ],
+    "grand_total": "550.10",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 4.18,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0207",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

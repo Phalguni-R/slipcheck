@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "D-1844",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "07/13/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "192.60"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "4",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "16.40"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "3",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "32.75"
+      }
+    ],
+    "grand_total": "643.75",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 1.59,
+  "input_tokens": 1155,
+  "output_tokens": 564,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0092",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

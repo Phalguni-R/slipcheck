@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "E-5664",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "09/30/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "4",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "16.40"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "5.20"
+      },
+      {
+        "description": "yellow Onions",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "126.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "4",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      }
+    ],
+    "grand_total": "771.35",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 1.7,
+  "input_tokens": 1155,
+  "output_tokens": 503,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0193",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

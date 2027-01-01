@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "G-9456",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "01/26/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "12",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "4.80"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "224.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "129.50"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "5.20"
+      },
+      {
+        "description": "Granulated Suger",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      }
+    ],
+    "grand_total": "983.30",
+    "received_by": null
+  },
+  "latency_s": 2.1,
+  "input_tokens": 1155,
+  "output_tokens": 565,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0214",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

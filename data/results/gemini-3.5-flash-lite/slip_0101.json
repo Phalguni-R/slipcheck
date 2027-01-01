@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "D-8501",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "03/11/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "73.80"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "5",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "6.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      }
+    ],
+    "grand_total": "502.65",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.54,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0101",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

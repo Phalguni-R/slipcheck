@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "6-1525",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "10/19/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "42.00"
+      }
+    ],
+    "grand_total": "87.45",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.29,
+  "input_tokens": 1155,
+  "output_tokens": 262,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0248",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

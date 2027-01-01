@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "B-5670",
+    "supplier": "Green valley Produce",
+    "delivery_date": "07/17/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "302.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "203.50"
+      }
+    ],
+    "grand_total": "1206.95",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.67,
+  "input_tokens": 1155,
+  "output_tokens": 445,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0142",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

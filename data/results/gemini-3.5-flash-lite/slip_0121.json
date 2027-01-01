@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "H-5625",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "06/17/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "152.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.50",
+        "line_total": "6.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "222.00"
+      }
+    ],
+    "grand_total": "606.10",
+    "received_by": null
+  },
+  "latency_s": 2.32,
+  "input_tokens": 1155,
+  "output_tokens": 379,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0121",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

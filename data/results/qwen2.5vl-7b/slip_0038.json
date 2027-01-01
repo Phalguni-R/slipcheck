@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "D-7302",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "02/24/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "4.00",
+        "line_total": "40.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "43.70",
+        "line_total": "349.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "57.20"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      }
+    ],
+    "grand_total": "471.60",
+    "received_by": "D. okafor"
+  },
+  "latency_s": 54.86,
+  "input_tokens": 1670,
+  "output_tokens": 480,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0038",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

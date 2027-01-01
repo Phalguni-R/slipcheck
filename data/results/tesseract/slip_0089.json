@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0089",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nSlip # ; G-4.762\n\nSupplier Lakeshore Foods\n\nDate 03/24/2026\n\nItem Qty Unit Price Total\n\nunsalted Butter 4.95 4.40\n\nchiken Breast \\b 3.36 Woo\n\nLarge E998 case 44.00 346.00\n\nGrand Total 4an.45\n\nReceived by L. Garcia\n\n",
+  "latency_s": 0.19
+}

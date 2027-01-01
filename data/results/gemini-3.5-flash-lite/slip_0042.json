@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "A-5986",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "03/01/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "150.75"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "109.50"
+      }
+    ],
+    "grand_total": "488.25",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 3.63,
+  "input_tokens": 1155,
+  "output_tokens": 267,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0042",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

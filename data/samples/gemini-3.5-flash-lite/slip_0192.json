@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "c-6634",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/29/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "166.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "107.00"
+      }
+    ],
+    "grand_total": "670.60",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 3.67,
+  "input_tokens": 1155,
+  "output_tokens": 329,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0192",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

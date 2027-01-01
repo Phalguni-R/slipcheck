@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "H-3091",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "10/01/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "150.75"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "cilantro",
+        "quantity": "12",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "14.40"
+      }
+    ],
+    "grand_total": "747.40",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.96,
+  "input_tokens": 1155,
+  "output_tokens": 446,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0021",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

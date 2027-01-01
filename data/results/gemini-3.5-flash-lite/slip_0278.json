@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "B-7502",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "03/13/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "5",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "46.25"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "247.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "73.80"
+      }
+    ],
+    "grand_total": "544.25",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 4.24,
+  "input_tokens": 1155,
+  "output_tokens": 449,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0278",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

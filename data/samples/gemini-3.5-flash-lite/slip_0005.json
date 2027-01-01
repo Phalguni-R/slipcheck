@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "F-9005",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "02/27/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "39.60"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "348.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "19.25"
+      }
+    ],
+    "grand_total": "723.80",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.64,
+  "input_tokens": 1155,
+  "output_tokens": 502,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0005",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

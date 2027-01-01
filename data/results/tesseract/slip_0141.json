@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0141",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nSlip # D-1994\n\nSupplier Lakeshore Foods\n\nDate 01/17/2026\n\nItem Qty Unit\n\nPrice\n\nTotal\n\nGreen Bell Peppers case\n\n27,50\n\n110.00\n\nRoma Tomatoes _ case\n\n13.50\n\n129.50\n\nCanned Chickpeas __12__ case\n\n30.75\n\n369.00\n\nGarlic Peeled Jar\n\nGas\n\n74.00\n\nRomaine Lettuce case\n\n32.00\n\n2338.00\n\nGrand Total 970.50\n\nReceived by a, Patel\n\n",
+  "latency_s": 0.18
+}

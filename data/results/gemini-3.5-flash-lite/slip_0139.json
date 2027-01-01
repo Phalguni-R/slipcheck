@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "E-7275",
+    "supplier": "Erie Meat & Poutry",
+    "delivery_date": "09/06/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "4.95"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "10",
+        "unit": "Case",
+        "unit_price": "27.50",
+        "line_total": "275.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "Case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "117.25"
+      }
+    ],
+    "grand_total": "966.40",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.81,
+  "input_tokens": 1155,
+  "output_tokens": 453,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0139",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

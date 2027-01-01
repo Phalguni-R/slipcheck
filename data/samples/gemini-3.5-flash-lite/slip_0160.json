@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "C-3913",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "10/05/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      }
+    ],
+    "grand_total": "387.20",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.01,
+  "input_tokens": 1155,
+  "output_tokens": 321,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0160",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

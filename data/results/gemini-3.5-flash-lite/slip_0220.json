@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "G-1745",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "06/29/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "52.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "185.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "2750.00",
+        "line_total": "24750.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "528.00"
+      },
+      {
+        "description": "Romain Lettuce",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      }
+    ],
+    "grand_total": "26108.60",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.98,
+  "input_tokens": 1155,
+  "output_tokens": 514,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0220",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0071",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # C-3AA4\n\nSupplier Emeire Dairy Co,\nDate V15/.2026\n\nItem Qty Unit Price Total\n\n>\n\nUnsalted Butter bb 495 49,50\n\nWhoie Mik Cs] Udo B20\n\nLarqe Eqgs 2 cas Woo 88.00\nOY\n\nRomaine Lettuce case 36.80 As4oo\n\nChicken Breast Ib 3.85 26.95\n\nGrandTotal 356,65 ata\n\nReceived by S. Kin\n\n",
+  "latency_s": 0.19
+}

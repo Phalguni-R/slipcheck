@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "H-2783",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "11/27/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "granubated sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      }
+    ],
+    "grand_total": "385.90",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.7,
+  "input_tokens": 1155,
+  "output_tokens": 265,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0170",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

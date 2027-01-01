@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "H-6636",
+    "supplier": "Buffalo wholesale Grocers",
+    "delivery_date": "09/15/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "22.80"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "83.75"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      }
+    ],
+    "grand_total": "448.35",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.51,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0128",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

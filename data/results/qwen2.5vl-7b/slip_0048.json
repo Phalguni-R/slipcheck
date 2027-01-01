@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "B-7730",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/07/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "192.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "418.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "6",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "189.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "3",
+        "unit": "bunch",
+        "unit_price": "1.32",
+        "line_total": "3.96"
+      }
+    ],
+    "grand_total": "1034.66",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 45.19,
+  "input_tokens": 1670,
+  "output_tokens": 386,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0048",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

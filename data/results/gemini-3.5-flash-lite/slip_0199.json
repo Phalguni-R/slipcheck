@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "F-4912",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "02/02/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "10",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "12.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "42.80"
+      }
+    ],
+    "grand_total": "562.10",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.37,
+  "input_tokens": 1155,
+  "output_tokens": 444,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0199",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

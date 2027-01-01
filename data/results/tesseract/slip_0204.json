@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0204",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # B-Sq21\n\nSupplier ereen Valley Produce\n\nDate 10/23/2026\n\nItem Qty Unit Price Total\n\nChicken Breast 3-85 19.25\n\nCanola oil jug 31.50 184.00\n\nBasmati Rice bag 29.00 290.00\n\nRomaine Lettuce case 32.00 128.00 |\n\nlarge eggs cage 44.00 176.00\n\nCanned Chickpeas 5 Cage = 24.60 123.00\n\nShredded Mozzarella bag 21.40 107.00\n\nGrandTotal 1032.25\n\nReceived by Ss. Kim\n\n",
+  "latency_s": 0.21
+}

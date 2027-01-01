@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "H-1768",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "11/26/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "205.20"
+      }
+    ],
+    "grand_total": "396.50",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.8,
+  "input_tokens": 1155,
+  "output_tokens": 323,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0091",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

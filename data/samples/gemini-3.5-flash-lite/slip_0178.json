@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "G-6990",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "05/22/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "22.80"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "62.40"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "275.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "283.50"
+      }
+    ],
+    "grand_total": "957.40",
+    "received_by": "A Chen"
+  },
+  "latency_s": 3.92,
+  "input_tokens": 1155,
+  "output_tokens": 447,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0178",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

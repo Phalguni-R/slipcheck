@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "H-2639",
+    "supplier": "Erie Meat + Poultry",
+    "delivery_date": "12/12/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "6",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "264.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      }
+    ],
+    "grand_total": "787.80",
+    "received_by": null
+  },
+  "latency_s": 2.27,
+  "input_tokens": 1155,
+  "output_tokens": 560,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0274",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

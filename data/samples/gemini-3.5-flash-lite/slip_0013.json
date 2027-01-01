@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "A-6050",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "01/21/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "137.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "21.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "87.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "54.45"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "3",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "32.75"
+      }
+    ],
+    "grand_total": "461.85",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.66,
+  "input_tokens": 1155,
+  "output_tokens": 566,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0013",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "E-6140",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "02/12/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "348.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "9",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "83.25"
+      }
+    ],
+    "grand_total": "1327.80",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 1.98,
+  "input_tokens": 1155,
+  "output_tokens": 571,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0282",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

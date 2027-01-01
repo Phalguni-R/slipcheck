@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "A-5658",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "09/03/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "9",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "10.80"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "33.50"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "110.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "20.80"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      }
+    ],
+    "grand_total": "736.10",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 54.18,
+  "input_tokens": 1670,
+  "output_tokens": 485,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0028",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

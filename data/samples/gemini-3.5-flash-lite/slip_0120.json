@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "A-5006",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "08/30/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "12",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "378.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "182.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "11",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "61.60"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "134.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      }
+    ],
+    "grand_total": "1297.20",
+    "received_by": null
+  },
+  "latency_s": 2.2,
+  "input_tokens": 1155,
+  "output_tokens": 563,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0120",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

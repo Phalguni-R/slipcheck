@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "A-9706",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "03/02/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "42.35"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "6",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "275.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "176.00"
+      }
+    ],
+    "grand_total": "790.75",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 3.09,
+  "input_tokens": 1155,
+  "output_tokens": 508,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0176",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "A-1108",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "09/22/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "330.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "4.80"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "4",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      }
+    ],
+    "grand_total": "404.60",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.98,
+  "input_tokens": 1155,
+  "output_tokens": 323,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0184",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

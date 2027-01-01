@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "F-2979",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "10/22/2026",
+    "items": [
+      {
+        "description": "Chiken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "54.75"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "88.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      }
+    ],
+    "grand_total": "447.45",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 5.3,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0243",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

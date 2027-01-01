@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "E-8604",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/14/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "256.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "19.80"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "348.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      }
+    ],
+    "grand_total": "972.80",
+    "received_by": null
+  },
+  "latency_s": 3.77,
+  "input_tokens": 1155,
+  "output_tokens": 560,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0277",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "D-6036",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "04/18/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "2",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "21.40"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "6",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "24.60"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "70.00"
+      }
+    ],
+    "grand_total": "446.95",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.68,
+  "input_tokens": 1155,
+  "output_tokens": 505,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0265",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

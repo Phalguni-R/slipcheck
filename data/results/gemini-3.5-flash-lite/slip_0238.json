@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "c-5150",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/28/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "28.50",
+        "line_total": "285.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "200.75"
+      }
+    ],
+    "grand_total": "660.15",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 5.36,
+  "input_tokens": 1155,
+  "output_tokens": 446,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0238",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

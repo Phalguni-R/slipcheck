@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "F-1182",
+    "supplier": "Buffalo wholesale grocers",
+    "delivery_date": "10/12/2026",
+    "items": [
+      {
+        "description": "Yellow Onions",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "70.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "88.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "160.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "31.62",
+        "line_total": "252.96"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      }
+    ],
+    "grand_total": "1062.21",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.86,
+  "input_tokens": 1155,
+  "output_tokens": 568,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0167",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0160",
+  "model": "tesseract",
+  "difficulty": "hard",
+  "text": "DELIVERY SLIP\nSip + C-3913\n\n_ Seppe = Buffalo Wholesale Grocers\nDate 10/05/2026\n\nem\n\nGreen Bell Peppers case 27.50 220.00\n\nLemons Case 38.00 14.00\n\nHeavy Cream gt $460 16.30\nGround Beef lb $20 36.40\n\nwy\n\n337,20\n\n",
+  "latency_s": 0.15
+}

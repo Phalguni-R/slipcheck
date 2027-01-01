@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "G-2435",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/05/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "36.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "4.80"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "4",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "16.40"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      }
+    ],
+    "grand_total": "371.35",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.41,
+  "input_tokens": 1155,
+  "output_tokens": 442,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0135",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "E-5327",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "01/26/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "1825.00",
+        "line_total": "18250.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "8",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "252.00"
+      }
+    ],
+    "grand_total": "18772.60",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 4.04,
+  "input_tokens": 1155,
+  "output_tokens": 276,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0152",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

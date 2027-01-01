@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "F-8607",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "11/21/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Granulated Suger",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "136.80"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "73.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "203.50"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "2",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "63.00"
+      }
+    ],
+    "grand_total": "649.55",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 5.32,
+  "input_tokens": 1155,
+  "output_tokens": 450,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0251",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

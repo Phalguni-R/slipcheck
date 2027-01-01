@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "A-5934",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/21/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "261.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      }
+    ],
+    "grand_total": "543.50",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 1.84,
+  "input_tokens": 1155,
+  "output_tokens": 263,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0163",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

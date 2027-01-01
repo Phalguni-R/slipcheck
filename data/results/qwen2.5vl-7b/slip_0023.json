@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "D-3619",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "05/12/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "4.91",
+        "line_total": "19.60"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      },
+      {
+        "description": "Large Bags",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "84.00"
+      }
+    ],
+    "grand_total": "127.60",
+    "received_by": "D. Ovafar"
+  },
+  "latency_s": 35.4,
+  "input_tokens": 1670,
+  "output_tokens": 232,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0023",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

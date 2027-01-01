@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "D-2419",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/19/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "308.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "42.80"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "109.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "203.50"
+      }
+    ],
+    "grand_total": "899.80",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 46.5,
+  "input_tokens": 1670,
+  "output_tokens": 388,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0025",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "medium"
+}

@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "L-7924",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "05/23/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "247.50"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "172.20"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      }
+    ],
+    "grand_total": "1317.80",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.24,
+  "input_tokens": 1155,
+  "output_tokens": 576,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0000",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

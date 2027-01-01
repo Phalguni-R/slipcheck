@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "H-5061",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "02/19/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "256.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "116.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "7.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      }
+    ],
+    "grand_total": "840.40",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.22,
+  "input_tokens": 1155,
+  "output_tokens": 448,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0074",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "E-8273",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "10/11/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "117.25"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "308.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "4.80"
+      },
+      {
+        "description": "Romaine lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "4",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "126.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "172.20"
+      },
+      {
+        "description": "Roma Tomatos",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "29.70"
+      }
+    ],
+    "grand_total": "1082.95",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.14,
+  "input_tokens": 1155,
+  "output_tokens": 569,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0268",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

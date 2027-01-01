@@ -1,0 +1,87 @@
+[
+  {
+    "model": "gemini-3.5-flash-lite",
+    "n_slips": 60,
+    "read_rate": 0.9691056910569106,
+    "read_rate_ci": [
+      0.9496699669966997,
+      0.9858525688756515
+    ],
+    "latency_median_s": 2.29,
+    "latency_p95_s": 5.1,
+    "field_accuracy": 0.9789757412398922,
+    "field_accuracy_ci": [
+      0.966120218579235,
+      0.9900826446280991
+    ],
+    "slip_exact_match": 0.7166666666666667,
+    "parse_ok_rate": 1.0,
+    "extra_rows": 0,
+    "by_field": {
+      "slip_number": 0.8166666666666667,
+      "supplier": 0.9666666666666667,
+      "delivery_date": 0.9333333333333333,
+      "grand_total": 0.95,
+      "received_by": 1.0,
+      "description": 0.9935691318327974,
+      "quantity": 0.9903536977491961,
+      "unit": 0.9935691318327974,
+      "unit_price": 0.9871382636655949,
+      "line_total": 0.9742765273311897
+    },
+    "by_difficulty": {
+      "clean": 0.9934426229508196,
+      "extreme": 0.95,
+      "hard": 0.9894736842105263,
+      "medium": 0.9978021978021978
+    }
+  },
+  {
+    "model": "qwen2.5vl-7b",
+    "n_slips": 60,
+    "read_rate": 0.9227642276422764,
+    "read_rate_ci": [
+      0.891699604743083,
+      0.9519615692554043
+    ],
+    "latency_median_s": 43.86,
+    "latency_p95_s": 168.39,
+    "field_accuracy": 0.9450134770889488,
+    "field_accuracy_ci": [
+      0.9219638242894057,
+      0.9662125340599454
+    ],
+    "slip_exact_match": 0.55,
+    "parse_ok_rate": 1.0,
+    "extra_rows": 0,
+    "by_field": {
+      "slip_number": 0.8166666666666667,
+      "supplier": 0.9666666666666667,
+      "delivery_date": 0.8666666666666667,
+      "grand_total": 0.7833333333333333,
+      "received_by": 0.9333333333333333,
+      "description": 0.977491961414791,
+      "quantity": 0.9614147909967846,
+      "unit": 0.9967845659163987,
+      "unit_price": 0.9260450160771704,
+      "line_total": 0.932475884244373
+    },
+    "by_difficulty": {
+      "clean": 0.9901639344262295,
+      "extreme": 0.8596774193548387,
+      "hard": 0.9831578947368421,
+      "medium": 0.9912087912087912
+    }
+  },
+  {
+    "model": "tesseract",
+    "n_slips": 60,
+    "read_rate": 0.17560975609756097,
+    "read_rate_ci": [
+      0.12187247780468119,
+      0.23505323505323505
+    ],
+    "latency_median_s": 0.15,
+    "latency_p95_s": 0.19
+  }
+]

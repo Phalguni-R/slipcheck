@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "B-2425",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/12/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "3",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "12.30"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "15.40"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "4",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "126.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      }
+    ],
+    "grand_total": "563.90",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.15,
+  "input_tokens": 1155,
+  "output_tokens": 444,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0138",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "E-2522",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "06/25/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "120.00",
+        "line_total": "720.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "31.90",
+        "line_total": "350.90"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "31.20"
+      }
+    ],
+    "grand_total": "1102.10",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.7,
+  "input_tokens": 1155,
+  "output_tokens": 269,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0153",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

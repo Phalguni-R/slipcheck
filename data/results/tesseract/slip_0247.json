@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0247",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nSlip # \u2014G-42%\n\nSupplier _ Empire Dair y Co,\nDate 04/23/2026\n\nItem Qty Unit Price Total\n\nRusSet Potatoes 2 bog 1.75 33.50\nShredded Hoz2arella 4 bag 2140 85.60\nCanola Oil 42 jug 3.50 ~~ 38.00\n\nGrand Total 497.10\n\nReceived by\n\n",
+  "latency_s": 0.2
+}

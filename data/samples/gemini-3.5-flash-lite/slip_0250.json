@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "G-8852",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "02/20/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "12",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "111.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "201.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "133.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "110.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "109.50"
+      }
+    ],
+    "grand_total": "693.20",
+    "received_by": null
+  },
+  "latency_s": 4.02,
+  "input_tokens": 1155,
+  "output_tokens": 446,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0250",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

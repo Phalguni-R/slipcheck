@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "63601",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/15/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "224.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "302.50"
+      }
+    ],
+    "grand_total": "790.75",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.68,
+  "input_tokens": 1155,
+  "output_tokens": 330,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0032",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

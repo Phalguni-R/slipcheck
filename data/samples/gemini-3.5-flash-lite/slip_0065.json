@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "A-4131",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "07/02/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "54.45"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "2",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "11.20"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "3",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "3.60"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "35.20",
+        "line_total": "70.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "201.00"
+      }
+    ],
+    "grand_total": "341.25",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.01,
+  "input_tokens": 1155,
+  "output_tokens": 383,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0065",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

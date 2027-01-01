@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "D-6772",
+    "supplier": "lakeshore foods",
+    "delivery_date": "11/22/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "57.20"
+      }
+    ],
+    "grand_total": "587.70",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 36.63,
+  "input_tokens": 1670,
+  "output_tokens": 276,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0039",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

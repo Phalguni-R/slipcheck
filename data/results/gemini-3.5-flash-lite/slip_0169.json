@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "F-6182",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "03/28/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "145.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "9.90"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "52.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      }
+    ],
+    "grand_total": "758.90",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.18,
+  "input_tokens": 1155,
+  "output_tokens": 503,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0169",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

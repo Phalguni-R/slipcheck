@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "64879",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "05/14/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "128.40"
+      }
+    ],
+    "grand_total": "605.00",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 1.61,
+  "input_tokens": 1155,
+  "output_tokens": 270,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0124",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

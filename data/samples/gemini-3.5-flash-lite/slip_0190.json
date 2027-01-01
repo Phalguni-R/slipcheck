@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "B-2702",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "11/13/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      }
+    ],
+    "grand_total": "434.25",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.27,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0190",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

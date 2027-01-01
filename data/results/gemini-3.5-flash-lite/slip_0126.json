@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "B-5240",
+    "supplier": "Green valley Produce",
+    "delivery_date": "01/12/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "5.72",
+        "line_total": "34.32"
+      },
+      {
+        "description": "Basmatti Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "9",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "83.25"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "42.35"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "canola oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      }
+    ],
+    "grand_total": "703.52",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.03,
+  "input_tokens": 1155,
+  "output_tokens": 557,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0126",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

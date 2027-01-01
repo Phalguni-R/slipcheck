@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "E-2923",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "06/01/26",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "2.30",
+        "line_total": "18.40"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "165.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "10.00",
+        "line_total": "40.00"
+      }
+    ],
+    "grand_total": "504.65",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 2.71,
+  "input_tokens": 1155,
+  "output_tokens": 383,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0085",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

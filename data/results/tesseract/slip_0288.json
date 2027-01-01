@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0288",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # 6-3 703\n\nSupplier \u2014_ Niagara Fresh Distributors\n\nDate 09/09/2026\n\nitem aty Unit Price\nHeavy Cream 5.60\nRomaine Lettuce case 32.00\nChicken Breast \\b 3.85\n\nCanned Chickpeas case 24.60\n\nYellow Onions bag 44.00\n\nLarge Eggs case 44.00\n\nGrand Total\n\nReceived by A. Chen\n\nTotal\n50.0\n224.00\n11.55\n123.00\n28.00\n264.00\n\n",
+  "latency_s": 0.2
+}

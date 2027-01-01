@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "H-8833",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/26/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "196.80"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "1",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "4.10"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      }
+    ],
+    "grand_total": "420.90",
+    "received_by": null
+  },
+  "latency_s": 1.52,
+  "input_tokens": 1155,
+  "output_tokens": 259,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0240",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

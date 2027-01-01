@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "B-4899",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "06/13/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "5",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "6.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "59.40"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "528.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Yellow onions",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "42.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      }
+    ],
+    "grand_total": "1099.40",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.99,
+  "input_tokens": 1155,
+  "output_tokens": 564,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0132",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

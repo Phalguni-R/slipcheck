@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "H-9037",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "03/28/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "176.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "29.00"
+      }
+    ],
+    "grand_total": "420.20",
+    "received_by": "L Garcia"
+  },
+  "latency_s": 2.5,
+  "input_tokens": 1155,
+  "output_tokens": 381,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0094",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

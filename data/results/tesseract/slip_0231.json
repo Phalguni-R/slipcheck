@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0231",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # G-84H\nsupplier Erie Meat & Poultry\nDate 44/06/2026\n\nItem Qty Unit Price Total\n\nCilantro bunch 1.20 40.80\n\nRusset Potatoes bag 18.42 128.94\nlb 3.85 23.10\n\njar 9.29 64.45\n\nChicken Breast\n\nGarlic Peeled\n\nGrandTotal 22759\n\nReceived by\n\n",
+  "latency_s": 0.16
+}

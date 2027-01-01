@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "G-2020",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "08/04/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "31.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "136.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "247.50"
+      }
+    ],
+    "grand_total": "415.50",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 35.36,
+  "input_tokens": 1670,
+  "output_tokens": 229,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0020",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "medium"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0133",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # G-6754\n\nSupplier buffalo Wholecale Grocers\nDate 02/12/2026\n\nItem Qty Unit Price Total\n\nCanned Chickpeas case 24.60 123.00\n\nHeavy Cream at 5.60 22.70\n\nRomain Lettuce case 32.00 128.00\n\nAll Purpose Flour Wt tng 4825 219.00\n\nGrandTotal 472.40\n\nReceived by Dd. Okafor\n\n",
+  "latency_s": 0.18
+}

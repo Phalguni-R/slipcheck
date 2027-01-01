@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "G-8348",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/12/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "166.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "49.20"
+      }
+    ],
+    "grand_total": "259.70",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.71,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0088",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

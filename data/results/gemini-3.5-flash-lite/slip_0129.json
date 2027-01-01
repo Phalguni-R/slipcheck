@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "D-7363",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "03/30/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "380.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "110.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "1",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "1.20"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      }
+    ],
+    "grand_total": "588.05",
+    "received_by": null
+  },
+  "latency_s": 2.5,
+  "input_tokens": 1155,
+  "output_tokens": 378,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0129",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

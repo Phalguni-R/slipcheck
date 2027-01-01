@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "D-9375",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "03/28/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "46.80"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "64.20"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "4",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "16.40"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      }
+    ],
+    "grand_total": "570.05",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 4.27,
+  "input_tokens": 1155,
+  "output_tokens": 565,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0017",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

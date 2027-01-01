@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "D-4970",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "05/17/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "148.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "52.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      }
+    ],
+    "grand_total": "1151.20",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.85,
+  "input_tokens": 1155,
+  "output_tokens": 508,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0206",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

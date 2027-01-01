@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "G-5133",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "08/29/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "76.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      }
+    ],
+    "grand_total": "248.85",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 33.86,
+  "input_tokens": 1670,
+  "output_tokens": 227,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0022",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "D-4066",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "05/24/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "2",
+        "unit": "jar",
+        "unit_price": "11.56",
+        "line_total": "23.12"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "192.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "7.70"
+      }
+    ],
+    "grand_total": "222.82",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.81,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0127",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

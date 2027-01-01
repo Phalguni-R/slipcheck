@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "D-6967",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "02/05/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "174.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "12",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "378.00"
+      }
+    ],
+    "grand_total": "885.50",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.91,
+  "input_tokens": 1155,
+  "output_tokens": 326,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0016",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

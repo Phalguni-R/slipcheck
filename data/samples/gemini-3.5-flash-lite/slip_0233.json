@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "F-5827",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "03/27/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "7.70"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "85.60"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "59.40"
+      },
+      {
+        "description": "Basmatti Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "184.25"
+      }
+    ],
+    "grand_total": "1473.95",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.72,
+  "input_tokens": 1155,
+  "output_tokens": 576,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0233",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

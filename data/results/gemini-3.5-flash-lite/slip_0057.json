@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "G-7697",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/14/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "384.00"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "2",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "63.00"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "9",
+        "unit": "qt",
+        "unit_price": "7.00",
+        "line_total": "63.00"
+      }
+    ],
+    "grand_total": "510.00",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.62,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0057",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

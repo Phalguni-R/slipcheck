@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "A-4570",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "02/07/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "9",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "83.25"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "9.90"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "4.43",
+        "line_total": "48.73"
+      },
+      {
+        "description": "Cilantero",
+        "quantity": "4",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "4.80"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "201.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "185.00"
+      }
+    ],
+    "grand_total": "565.48",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.13,
+  "input_tokens": 1155,
+  "output_tokens": 502,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0087",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

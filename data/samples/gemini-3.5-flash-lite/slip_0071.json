@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "C-3114",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "09/15/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "49.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "88.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "36.80",
+        "line_total": "184.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "26.95"
+      }
+    ],
+    "grand_total": "356.65",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.8,
+  "input_tokens": 1155,
+  "output_tokens": 378,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0071",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

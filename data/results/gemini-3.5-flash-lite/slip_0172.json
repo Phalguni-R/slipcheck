@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "D-9485",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "07/18/2026",
+    "items": [
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "2460.00",
+        "line_total": "27060.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "54.75"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      }
+    ],
+    "grand_total": "27978.05",
+    "received_by": null
+  },
+  "latency_s": 3.21,
+  "input_tokens": 1155,
+  "output_tokens": 512,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0172",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,63 @@
+{
+  "raw": {
+    "slip_number": "E-4190",
+    "supplier": "Green valley Produce",
+    "delivery_date": "11/03/2026",
+    "items": [
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "canned chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "4.95"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "330.00"
+      },
+      {
+        "description": "canola Oil",
+        "quantity": "7",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "220.50"
+      }
+    ],
+    "grand_total": "922.45",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 5.59,
+  "input_tokens": 1155,
+  "output_tokens": 445,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0180",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

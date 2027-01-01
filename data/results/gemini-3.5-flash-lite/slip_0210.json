@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "A-5221",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "3/16/2026",
+    "items": [
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "21.40"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "128.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "495.00",
+        "line_total": "4455.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "1.85",
+        "line_total": "9.25"
+      }
+    ],
+    "grand_total": "4613.65",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.77,
+  "input_tokens": 1155,
+  "output_tokens": 328,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0210",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

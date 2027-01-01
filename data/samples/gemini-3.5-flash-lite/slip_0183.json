@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "C-8807",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "07/01/2026",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "159.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "6",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "24.60"
+      }
+    ],
+    "grand_total": "412.20",
+    "received_by": null
+  },
+  "latency_s": 2.03,
+  "input_tokens": 1155,
+  "output_tokens": 259,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0183",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

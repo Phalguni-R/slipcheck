@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "D-3201",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/15/2026",
+    "items": [
+      {
+        "description": "yellow onions",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "140.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "167.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "12",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "14.40"
+      },
+      {
+        "description": "Green Bell Pepers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "1",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "9.25"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "172.20"
+      }
+    ],
+    "grand_total": "1014.85",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.7,
+  "input_tokens": 1155,
+  "output_tokens": 514,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0140",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

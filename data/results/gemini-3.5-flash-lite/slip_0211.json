@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "D-3262",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "12/19/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "55.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "26.95"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "9",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "50.40"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "418.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Canned chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      }
+    ],
+    "grand_total": "1308.55",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.08,
+  "input_tokens": 1155,
+  "output_tokens": 511,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0211",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

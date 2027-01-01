@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "L-4817",
+    "supplier": "Green valley produce",
+    "delivery_date": "01/19/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "201.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "3200.00",
+        "line_total": "12800.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "11.56",
+        "line_total": "92.48"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "34.65"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "36.50"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "283.50"
+      }
+    ],
+    "grand_total": "13738.13",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 3.95,
+  "input_tokens": 1155,
+  "output_tokens": 576,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0242",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

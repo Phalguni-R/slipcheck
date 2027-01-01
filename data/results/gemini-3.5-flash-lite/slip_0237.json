@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "B-9605",
+    "supplier": "Green valley Produce",
+    "delivery_date": "12/17/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "137.50"
+      },
+      {
+        "description": "Heavy cream",
+        "quantity": "11",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "61.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "149.80"
+      }
+    ],
+    "grand_total": "427.90",
+    "received_by": null
+  },
+  "latency_s": 4.95,
+  "input_tokens": 1155,
+  "output_tokens": 381,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0237",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

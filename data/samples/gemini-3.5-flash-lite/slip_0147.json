@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "A-4481",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "05/18/2021",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "221.40"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "83.75"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "1",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "31.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "3",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "16.80"
+      }
+    ],
+    "grand_total": "502.40",
+    "received_by": null
+  },
+  "latency_s": 2.37,
+  "input_tokens": 1155,
+  "output_tokens": 498,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0147",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

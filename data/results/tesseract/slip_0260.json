@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0260",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # F-2083\n\nsupplier Buffalo Wholesale Grocers\nDate 04/12/2026\n\nItem Qty Unit Price Total\n\nRoma Tomatoes case 18.50 92.50\n\nLar ge Eggs case 44.00 352.00\n\nLemons case 38.00 342.00\nWhole Milk got 410 8.20\n\nAll Purpose Flour bag 18.25  +3.00\nChicken Breast 42 |b 3.85 46.20\n\nCilantro bunch 1.20 9.60\nYellow Onions 12 bag 4.00 _\u2014 68.00\n\nGrand Total 1091.50\n\nReceived by A. Chen\n\n",
+  "latency_s": 0.2
+}

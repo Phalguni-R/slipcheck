@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "B-9419",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "11/18/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "185.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "83.75"
+      },
+      {
+        "description": "canola oil",
+        "quantity": "3",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "94.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "440.00"
+      },
+      {
+        "description": "whole Milk",
+        "quantity": "1",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "4.10"
+      },
+      {
+        "description": "unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      }
+    ],
+    "grand_total": "849.70",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 5.29,
+  "input_tokens": 1155,
+  "output_tokens": 502,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0263",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

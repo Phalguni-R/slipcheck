@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "C-7209",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "07/19/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "32.00"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "11",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "54.45"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "283.50"
+      }
+    ],
+    "grand_total": "369.95",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.71,
+  "input_tokens": 1155,
+  "output_tokens": 265,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0009",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "E-1368",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "06/09/2026",
+    "items": [
+      {
+        "description": "Heavy Cream",
+        "quantity": "4",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "22.40"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "1",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "31.50"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "171.20"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "33.70"
+      }
+    ],
+    "grand_total": "305.00",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.17,
+  "input_tokens": 1155,
+  "output_tokens": 383,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0224",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

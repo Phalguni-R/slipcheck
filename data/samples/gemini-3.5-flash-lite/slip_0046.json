@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "A-9543",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/23/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "54.75"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "12",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "14.40"
+      }
+    ],
+    "grand_total": "95.25",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 1.91,
+  "input_tokens": 1155,
+  "output_tokens": 319,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0046",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

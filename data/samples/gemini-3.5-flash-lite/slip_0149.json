@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "A-7197",
+    "supplier": "Eric Meat & Poultry",
+    "delivery_date": "05/11/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "352.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "23.54",
+        "line_total": "70.62"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "29.70"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "8",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "44.80"
+      }
+    ],
+    "grand_total": "533.52",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.01,
+  "input_tokens": 1155,
+  "output_tokens": 384,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0149",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

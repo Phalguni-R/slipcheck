@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "C-4871",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "03/16/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "3800.00",
+        "line_total": "19000.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "256.80"
+      }
+    ],
+    "grand_total": "19322.50",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.61,
+  "input_tokens": 1155,
+  "output_tokens": 331,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0054",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

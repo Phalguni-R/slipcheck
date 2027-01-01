@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "D-5914",
+    "supplier": "Eric Meat & Poultry",
+    "delivery_date": "02/11/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "164.25"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "168.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "235.40"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "192.50"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "2",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "8.20"
+      }
+    ],
+    "grand_total": "793.95",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.41,
+  "input_tokens": 1155,
+  "output_tokens": 449,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0096",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

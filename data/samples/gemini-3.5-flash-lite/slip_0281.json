@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "C-8190",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "06/12/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "176.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "164.25"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "107.00"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "456.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "6",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "33.60"
+      }
+    ],
+    "grand_total": "1319.85",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 3.34,
+  "input_tokens": 1155,
+  "output_tokens": 571,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0281",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "A-354q",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "11/13/2026",
+    "items": [
+      {
+        "description": "Ground Beef",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "15.60"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "10",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "56.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "484.00"
+      },
+      {
+        "description": "All Purpose flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "2",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "2.40"
+      }
+    ],
+    "grand_total": "685.75",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 3.48,
+  "input_tokens": 1155,
+  "output_tokens": 382,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0050",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

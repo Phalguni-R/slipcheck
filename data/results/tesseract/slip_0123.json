@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0123",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nSlip # _A-3332\n\nSupplier Erie Meat & Poultry\n\nDate ' 05/24/2026\n\nItem Qty Unit Price Total\n\nGranulated Sugar bQg 22.80 250.80\n\nUrcalted Butter 12 lb 4.95 57.40\n\nlarge Eq9\u00a2 Case 44.00 44.00\n\nGrand Total _ 354.20 me\n\nReceived by M. Rossi\n\n",
+  "latency_s": 0.17
+}

@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "D-8517",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "12/18/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "30.80"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "10",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "12.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      }
+    ],
+    "grand_total": "975.60",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 5.52,
+  "input_tokens": 1155,
+  "output_tokens": 506,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0012",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

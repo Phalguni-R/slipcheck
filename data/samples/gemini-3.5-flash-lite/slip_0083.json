@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "H-3198",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "08/28/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "2900.00",
+        "line_total": "2900.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "148.00"
+      }
+    ],
+    "grand_total": "3071.25",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.97,
+  "input_tokens": 1155,
+  "output_tokens": 327,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0083",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

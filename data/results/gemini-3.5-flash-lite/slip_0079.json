@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "slip_number": "A-3262",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "04/17/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "12",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "11",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "13.20"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "110.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      }
+    ],
+    "grand_total": "659.25",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.42,
+  "input_tokens": 1155,
+  "output_tokens": 506,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0079",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

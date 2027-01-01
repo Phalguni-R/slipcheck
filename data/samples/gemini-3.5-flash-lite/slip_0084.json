@@ -1,0 +1,58 @@
+{
+  "raw": {
+    "slip_number": "B-4027",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "09/02/2026",
+    "items": [
+      {
+        "description": "Garlic Peeled",
+        "quantity": "11",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "101.75"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "3",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "3.60"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "32.00"
+      }
+    ],
+    "grand_total": "362.05",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 2.77,
+  "input_tokens": 1155,
+  "output_tokens": 385,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0084",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

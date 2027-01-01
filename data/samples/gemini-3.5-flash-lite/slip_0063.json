@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "G-1025",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "06/30/2026",
+    "items": [
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "148.00"
+      }
+    ],
+    "grand_total": "695.00",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 3.86,
+  "input_tokens": 1155,
+  "output_tokens": 268,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0063",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0138",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # B-2425\n\nsupplier Empire Dairy Co.\npate  -\u2014*0/12/2026\n\nItem Qty Price Total\n\nBasmati Rice 3 29.00 232.00\nShredded Mozzarella 1g 21.40 64.20\nWhole Mik 4.10 12.30\nChicken Breast 33S 15.40\nCanola Oil 9 J 31.50 126.00\nLemons se 33.00 119.00\n\nuo\n\nGrandtota $63.90 _\n\nReceived by L. Garcia\n\n",
+  "latency_s": 0.19
+}

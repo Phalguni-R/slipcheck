@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "H-2160",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "07/16/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Green Bell Pepers",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "330.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "56.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "7",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "8.40"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "200.75"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "2",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "18.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      }
+    ],
+    "grand_total": "1196.05",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 1.66,
+  "input_tokens": 1155,
+  "output_tokens": 572,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0114",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

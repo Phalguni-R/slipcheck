@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "A-9655",
+    "supplier": "Green valley Produce",
+    "delivery_date": "08/05/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "11",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "101.75"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "62.40"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "266.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "203.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      }
+    ],
+    "grand_total": "907.35",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 4.24,
+  "input_tokens": 1155,
+  "output_tokens": 508,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0297",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

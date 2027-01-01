@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "H-2712",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "08/01/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "4.95"
+      },
+      {
+        "description": "Canned chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Canola oil",
+        "quantity": "11",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "346.50"
+      },
+      {
+        "description": "Granulated sugar",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "250.80"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "484.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "7",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "28.70"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "6",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "33.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "7",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "36.40"
+      }
+    ],
+    "grand_total": "1430.95",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.71,
+  "input_tokens": 1155,
+  "output_tokens": 564,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0104",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

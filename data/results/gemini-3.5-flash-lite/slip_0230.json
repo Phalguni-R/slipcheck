@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "G-7251",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/07/2026",
+    "items": [
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "21.28",
+        "line_total": "63.84"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "24.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "109.50"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "342.00"
+      }
+    ],
+    "grand_total": "759.94",
+    "received_by": "A Chen"
+  },
+  "latency_s": 5.0,
+  "input_tokens": 1155,
+  "output_tokens": 383,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0230",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

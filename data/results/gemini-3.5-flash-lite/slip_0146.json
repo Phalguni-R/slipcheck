@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "B-8709",
+    "supplier": "Green valley Produce",
+    "delivery_date": "11/24/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "44.55"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "50.25"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "220.00"
+      },
+      {
+        "description": "Shredded Mozzarela",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "42.80"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "41.60"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "55.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "5",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "28.00"
+      }
+    ],
+    "grand_total": "777.90",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 1.93,
+  "input_tokens": 1155,
+  "output_tokens": 563,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0146",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0201",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DEEIVERY SLIP\nSlip # G=41104\n\nSupplier Lakeshore Foods\n\nDate 09/23/2026\n\nItem\n\nQty\n\nUnit\n\nPrice\n\nTotal\n\nCanned Chickpeas\n\n\"1\n\ncase\n\n24.60\n\n210.60\n\nAll Purpose Flour\n\nbag\n\n18.25\n\n18.25\n\nGarlic Peeled\n\njar\n\n9.25\n\n95.50\n\nRusset Potatoes\n\nbag\n\n16.45\n\n150.745\n\nYellow Onions\n\n14.00\n\n168.00\n\nGranulated Suger\n\nbag\n\n22.80\n\n159.60\n\nLemons\n\ncase\n\n38.00\n\n228.00\n\nReceived by L. Garcia\n\nGrand Total\n\n1050.70\n\n",
+  "latency_s": 0.19
+}

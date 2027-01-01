@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "A-1108",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "10/10/2026",
+    "items": [
+      {
+        "description": "Large Eggs",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "44.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "9",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "10.80"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "1",
+        "unit": "lb",
+        "unit_price": "4.81",
+        "line_total": "4.81"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "33.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "32.00"
+      },
+      {
+        "description": "Green Bell Pepers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      }
+    ],
+    "grand_total": "236.91",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 3.1,
+  "input_tokens": 1155,
+  "output_tokens": 560,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0095",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

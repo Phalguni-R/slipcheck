@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "E-1536",
+    "supplier": "Eric Meat & Poultry",
+    "delivery_date": "07/09/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "72.90",
+        "line_total": "159.60"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "8",
+        "unit": "lb",
+        "unit_price": "4.70",
+        "line_total": "37.60"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.25",
+        "line_total": "23.10"
+      }
+    ],
+    "grand_total": "211.30",
+    "received_by": "S Kim"
+  },
+  "latency_s": 37.98,
+  "input_tokens": 1670,
+  "output_tokens": 226,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0043",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "extreme"
+}

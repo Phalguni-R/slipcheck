@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "6-8668",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "05/09/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "49.50"
+      },
+      {
+        "description": "yellow onions",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "15.40",
+        "line_total": "107.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "165.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "74.00"
+      }
+    ],
+    "grand_total": "396.30",
+    "received_by": null
+  },
+  "latency_s": 30.58,
+  "input_tokens": 1670,
+  "output_tokens": 280,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0004",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "clean"
+}

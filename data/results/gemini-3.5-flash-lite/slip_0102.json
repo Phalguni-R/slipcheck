@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "D-6339",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "05/24/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "146.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "228.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "1",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "49.50"
+      }
+    ],
+    "grand_total": "507.80",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 1.98,
+  "input_tokens": 1155,
+  "output_tokens": 380,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0102",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "slip_number": "H-9270",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "10/05/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "3",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "3.60"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "10",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "56.00"
+      }
+    ],
+    "grand_total": "249.60",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 4.19,
+  "input_tokens": 1155,
+  "output_tokens": 262,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0271",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean"
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0037",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # D-4402\n\nSupplier Empire Dairy Co,\nJ\n\nDate 40/43/2026\n\nItem Qty Unit Price Total\n\naranulated Suaar\nGround Beef\n\nYellow Onions\n\nGrand Total 383,00\n\nReceived by A, Chen\n\n",
+  "latency_s": 0.14
+}

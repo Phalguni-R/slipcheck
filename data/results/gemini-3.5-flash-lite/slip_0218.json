@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "E-3906",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/24/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "67.00"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "270.60"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "46.80"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "85.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "18.25"
+      }
+    ],
+    "grand_total": "919.75",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 2.74,
+  "input_tokens": 1155,
+  "output_tokens": 566,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0218",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "L-5663",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "06/16/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "232.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "418.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "2",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "63.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "219.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "128.40"
+      }
+    ],
+    "grand_total": "1090.50",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 4.37,
+  "input_tokens": 1155,
+  "output_tokens": 510,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0188",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

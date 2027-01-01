@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "A-4921",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/17/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "384.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "147.60"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "7",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "220.50"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "114.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "116.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "5",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "26.00"
+      }
+    ],
+    "grand_total": "1095.95",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.68,
+  "input_tokens": 1155,
+  "output_tokens": 566,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0116",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

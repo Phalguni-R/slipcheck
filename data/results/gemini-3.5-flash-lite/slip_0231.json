@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "G-8471",
+    "supplier": "Erie Meat & Poultry",
+    "delivery_date": "11/06/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "9",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "10.80"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.42",
+        "line_total": "128.94"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      }
+    ],
+    "grand_total": "227.59",
+    "received_by": null
+  },
+  "latency_s": 3.85,
+  "input_tokens": 1155,
+  "output_tokens": 321,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0231",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium"
+}

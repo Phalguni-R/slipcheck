@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0001",
+  "model": "tesseract",
+  "difficulty": "medium",
+  "text": "DELIVERY SLIP\n\nSlip # F-U450\n\nSupplier Erie Heat &k P oultry\n\nDate 02/05/2026\nItem Qty Unit\nGarlic peeled\n\nHeavy cream\n\nCanda Oil\n\nCanned ch ickee as\n\nGrandTotal 442, 55\n\nReceived by S. Kir\n\n",
+  "latency_s": 0.14
+}

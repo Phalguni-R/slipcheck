@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "H-5243",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "01/18/2026",
+    "items": [
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "2",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "49.20"
+      },
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "160.00"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "7",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "129.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "23.10"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "1",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "14.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "190.00"
+      }
+    ],
+    "grand_total": "632.50",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 5.42,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0239",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

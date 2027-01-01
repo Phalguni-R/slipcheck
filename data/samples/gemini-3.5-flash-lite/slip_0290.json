@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "B-6300",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "01/15/2026",
+    "items": [
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "21.55"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "12",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "378.00"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "396.00"
+      },
+      {
+        "description": "canned Chickpeas",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "123.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "10",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "92.50"
+      },
+      {
+        "description": "Roma Tomatoes",
+        "quantity": "11",
+        "unit": "case",
+        "unit_price": "18.50",
+        "line_total": "203.50"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "140.00"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "4",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "85.60"
+      }
+    ],
+    "grand_total": "1440.15",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.58,
+  "input_tokens": 1155,
+  "output_tokens": 574,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0290",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

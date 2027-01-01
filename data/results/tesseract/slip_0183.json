@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0183",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # C-8807\n\nsupplier Magara Fresh Distributors\n\nDate 07/01/2026\n\nItem Qty Unit Price Total\n\nLemong case 38.00 228.00\n\nGranulated Sugar bog 22.80 159.60\n\nWhole Milk gal \u20184.10 24.60\n\nGrandTotal 472.20 ;\n\nReceived by\n\n",
+  "latency_s": 0.17
+}

@@ -1,0 +1,77 @@
+{
+  "raw": {
+    "slip_number": "8-6530",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "02/19/2026",
+    "items": [
+      {
+        "description": "Canola Oil",
+        "quantity": "10",
+        "unit": "jug",
+        "unit_price": "31.60",
+        "line_total": "316.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "7",
+        "unit": "pt",
+        "unit_price": "5.60",
+        "line_total": "39.20"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "19.80"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "246.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "4",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "20.80"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "247.50"
+      },
+      {
+        "description": "Granulated Sugar",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "12.80",
+        "line_total": "38.40"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      }
+    ],
+    "grand_total": "1040.70",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.31,
+  "input_tokens": 1155,
+  "output_tokens": 568,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0228",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme"
+}

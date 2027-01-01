@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "D-7928",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "03/15/2026",
+    "items": [
+      {
+        "description": "Canola oil",
+        "quantity": "9",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "283.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Yellow onions",
+        "quantity": "9",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "126.00"
+      }
+    ],
+    "grand_total": "668.60",
+    "received_by": "D. Okafor"
+  },
+  "latency_s": 2.13,
+  "input_tokens": 1155,
+  "output_tokens": 330,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0279",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

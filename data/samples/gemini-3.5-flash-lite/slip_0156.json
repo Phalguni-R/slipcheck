@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "slip_number": "A-3481",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "07/31/2016",
+    "items": [
+      {
+        "description": "Lemons",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "304.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "34.65"
+      },
+      {
+        "description": "unsalted Butter",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "14.85"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "24.00",
+        "line_total": "48.00"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "8",
+        "unit": "bag",
+        "unit_price": "20.99",
+        "line_total": "167.92"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "6",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "33.60"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "6",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "165.00"
+      }
+    ],
+    "grand_total": "866.42",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.42,
+  "input_tokens": 1155,
+  "output_tokens": 561,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0156",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

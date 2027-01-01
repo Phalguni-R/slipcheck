@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "slip_number": "F-6653",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "09/04/2026",
+    "items": [
+      {
+        "description": "Romaine Lettuce",
+        "quantity": "9",
+        "unit": "case",
+        "unit_price": "32.00",
+        "line_total": "288.00"
+      },
+      {
+        "description": "Basmati Rice",
+        "quantity": "11",
+        "unit": "bag",
+        "unit_price": "29.00",
+        "line_total": "319.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "12",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "67.20"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "5",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "157.50"
+      },
+      {
+        "description": "Large Eggs",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "44.00",
+        "line_total": "440.00"
+      }
+    ],
+    "grand_total": "1292.20",
+    "received_by": "M. Rossi"
+  },
+  "latency_s": 4.88,
+  "input_tokens": 1155,
+  "output_tokens": 446,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0173",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "clean",
+  "temperature": 1.0,
+  "perturbed": true
+}

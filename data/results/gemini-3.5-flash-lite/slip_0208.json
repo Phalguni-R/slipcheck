@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "C-1301",
+    "supplier": "Empire Dairy Co.",
+    "delivery_date": "10/26/2026",
+    "items": [
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "12",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "46.20"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "2",
+        "unit": "lb",
+        "unit_price": "5.20",
+        "line_total": "10.40"
+      },
+      {
+        "description": "All Purpose Flour",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "91.25"
+      }
+    ],
+    "grand_total": "231.85",
+    "received_by": "S. Kim"
+  },
+  "latency_s": 4.23,
+  "input_tokens": 1155,
+  "output_tokens": 321,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0208",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

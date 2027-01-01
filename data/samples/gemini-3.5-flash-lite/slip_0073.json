@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "E-8912",
+    "supplier": "Lakeshore Foods",
+    "delivery_date": "12/17/2026",
+    "items": [
+      {
+        "description": "Unsalted Butter",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "49.50"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "12",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "295.20"
+      },
+      {
+        "description": "Shredded Mozzarella",
+        "quantity": "10",
+        "unit": "bag",
+        "unit_price": "21.40",
+        "line_total": "214.00"
+      },
+      {
+        "description": "Cilantro",
+        "quantity": "6",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "7.20"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "38.50"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "1",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "4.10"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "1",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "5.60"
+      }
+    ],
+    "grand_total": "614.10",
+    "received_by": "A. Chen"
+  },
+  "latency_s": 2.22,
+  "input_tokens": 1155,
+  "output_tokens": 505,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0073",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

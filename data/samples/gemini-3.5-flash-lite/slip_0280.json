@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "E-3374",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "09/01/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "8",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "9.60"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "7",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "64.75"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "5",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "137.50"
+      }
+    ],
+    "grand_total": "211.85",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 2.01,
+  "input_tokens": 1155,
+  "output_tokens": 264,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0280",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "medium",
+  "temperature": 1.0,
+  "perturbed": true
+}

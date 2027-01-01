@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "A-3159",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "07/03/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "10",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "4",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "6",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "84.00"
+      }
+    ],
+    "grand_total": "260.40",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 38.97,
+  "input_tokens": 1670,
+  "output_tokens": 278,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0045",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "hard"
+}

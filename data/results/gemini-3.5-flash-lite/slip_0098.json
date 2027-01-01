@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "slip_number": "G-4803",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "06/24/2026",
+    "items": [
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "3",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "11.55"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "10",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "380.00"
+      },
+      {
+        "description": "Canned Chickpeas",
+        "quantity": "4",
+        "unit": "case",
+        "unit_price": "24.60",
+        "line_total": "98.40"
+      }
+    ],
+    "grand_total": "610.45",
+    "received_by": null
+  },
+  "latency_s": 1.97,
+  "input_tokens": 1155,
+  "output_tokens": 317,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0098",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard"
+}

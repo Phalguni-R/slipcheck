@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "slip_number": "B-6536",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "11/11/2026",
+    "items": [
+      {
+        "description": "Russet Potatoes",
+        "quantity": "3",
+        "unit": "bag",
+        "unit_price": "19.26",
+        "line_total": "57.78"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "8",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "32.80"
+      },
+      {
+        "description": "Granulated Suger",
+        "quantity": "2",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "45.60"
+      }
+    ],
+    "grand_total": "136.18",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.49,
+  "input_tokens": 1155,
+  "output_tokens": 263,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0134",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

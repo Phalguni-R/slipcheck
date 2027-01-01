@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "E-7251",
+    "supplier": "Green Valey Produce",
+    "delivery_date": "03/04/2026",
+    "items": [
+      {
+        "description": "All Purpose Flour",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "18.25",
+        "line_total": "127.75"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "83.75"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Heavy Cream",
+        "quantity": "6",
+        "unit": "qt",
+        "unit_price": "5.60",
+        "line_total": "38.60"
+      }
+    ],
+    "grand_total": "334.10",
+    "received_by": "M. ROSSi"
+  },
+  "latency_s": 1.72,
+  "input_tokens": 1155,
+  "output_tokens": 324,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0195",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "hard",
+  "temperature": 1.0,
+  "perturbed": true
+}

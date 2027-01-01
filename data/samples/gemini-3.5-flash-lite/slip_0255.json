@@ -1,0 +1,51 @@
+{
+  "raw": {
+    "slip_number": "D-2031",
+    "supplier": "Green Valley Produce",
+    "delivery_date": "04/29/2026",
+    "items": [
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "3",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "82.50"
+      },
+      {
+        "description": "canola Oil",
+        "quantity": "4",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "126.00"
+      },
+      {
+        "description": "Chicken Breast",
+        "quantity": "9",
+        "unit": "lb",
+        "unit_price": "3.85",
+        "line_total": "34.65"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "31",
+        "unit": "bag",
+        "unit_price": "5.95",
+        "line_total": "184.25"
+      }
+    ],
+    "grand_total": "427.40",
+    "received_by": null
+  },
+  "latency_s": 4.68,
+  "input_tokens": 1155,
+  "output_tokens": 319,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0255",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0084",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\nslip # B-4.23\n\nSupplier Lakeshore Foods\n\nDate 09/02/2026\n\nItem Qty Unit Price Total\n\nGarlic Peeled M jar Ts 104.45\n\nCanola oil 3 45015450\n\nHeavy Cream 12 qt 5.60 64.20\n\nCilantro bunch 4.20 3.60\n\nRomaine Lettuce CaSe 3.2.00 3.2.00\n\nGrandTotal 362.05\n\nReceived by J. Patel\n\n",
+  "latency_s": 0.19
+}

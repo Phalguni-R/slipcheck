@@ -1,0 +1,72 @@
+{
+  "raw": {
+    "slip_number": "E-9376",
+    "supplier": "Buffalo Wholesale Grocers",
+    "delivery_date": "10/20/2026",
+    "items": [
+      {
+        "description": "Granulated Sugar",
+        "quantity": "12",
+        "unit": "bag",
+        "unit_price": "22.80",
+        "line_total": "273.60"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "5",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "description": "Unsalted Butter",
+        "quantity": "6",
+        "unit": "lb",
+        "unit_price": "4.95",
+        "line_total": "29.70"
+      },
+      {
+        "description": "Garlic Peeled",
+        "quantity": "8",
+        "unit": "jar",
+        "unit_price": "9.25",
+        "line_total": "74.00"
+      },
+      {
+        "description": "Lemons",
+        "quantity": "8",
+        "unit": "case",
+        "unit_price": "38.00",
+        "line_total": "304.00"
+      },
+      {
+        "description": "Russet Potatoes",
+        "quantity": "7",
+        "unit": "bag",
+        "unit_price": "16.75",
+        "line_total": "117.25"
+      },
+      {
+        "description": "Green Bell Peppers",
+        "quantity": "1",
+        "unit": "case",
+        "unit_price": "27.50",
+        "line_total": "27.50"
+      }
+    ],
+    "grand_total": "846.55",
+    "received_by": "J. Patel"
+  },
+  "latency_s": 4.58,
+  "input_tokens": 1155,
+  "output_tokens": 505,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0203",
+  "model": "gemini-3.5-flash-lite",
+  "difficulty": "extreme",
+  "temperature": 1.0,
+  "perturbed": true
+}

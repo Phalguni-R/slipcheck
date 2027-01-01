@@ -1,0 +1,7 @@
+{
+  "slip_id": "slip_0126",
+  "model": "tesseract",
+  "difficulty": "clean",
+  "text": "DELIVERY SLIP\n\nSlip # B-5240\n\nSupplier Green valley Produce\n\nDate aA/iz/2o2b\n\nItem Qty\n\nUnit\n\nPrice\n\nTotal\n\nGround Beef\n\n5 72.\n\n34.32\n\nBasmatti Rice\n\nYao,\n\n24.90\n\n203,00\n\nGarlic Peeled\n\njav\n\n425\n\n8.25\n\nHeavy Weam\n\n4t\n\n5.bo\n\n5.60\n\nChicken Breast\n\n3.35\n\n42,35\n\nWhole milk\n\n921\n\n4.10\n\n20.50\n\nLaVge E998\n\ncase\n\n44.00\n\n220,00\n\ncanola oil\n\nJug\n\n31.50\n\n44.50\n\nReceived by A. Chen\n\nGrand Total 703, 52\n\n",
+  "latency_s": 0.19
+}

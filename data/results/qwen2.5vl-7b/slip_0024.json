@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "slip_number": "B-1672",
+    "supplier": "Niagara Fresh Distributors",
+    "delivery_date": "09/30/2026",
+    "items": [
+      {
+        "description": "Cilantro",
+        "quantity": "10",
+        "unit": "bunch",
+        "unit_price": "1.20",
+        "line_total": "12.00"
+      },
+      {
+        "description": "Canola Oil",
+        "quantity": "1",
+        "unit": "jug",
+        "unit_price": "31.50",
+        "line_total": "31.50"
+      },
+      {
+        "description": "Yellow Onions",
+        "quantity": "5",
+        "unit": "bag",
+        "unit_price": "14.00",
+        "line_total": "70.00"
+      },
+      {
+        "description": "Ground Beef",
+        "quantity": "10",
+        "unit": "lb",
+        "unit_price": "6.50",
+        "line_total": "65.00"
+      },
+      {
+        "description": "Whole Milk",
+        "quantity": "11",
+        "unit": "gal",
+        "unit_price": "4.10",
+        "line_total": "45.10"
+      }
+    ],
+    "grand_total": "223.60",
+    "received_by": "L. Garcia"
+  },
+  "latency_s": 43.67,
+  "input_tokens": 1670,
+  "output_tokens": 329,
+  "thinking_tokens": null,
+  "extraction_error": null,
+  "parsed_ok": true,
+  "parse_error": null,
+  "slip_id": "slip_0024",
+  "model": "qwen2.5vl:7b",
+  "difficulty": "medium"
+}
