@@ -8,3 +8,5 @@ __pycache__/
 data/generated/
 data/results_v1/
 data/slipcheck.db
+data/uploads/
+data/slipcheck.db
